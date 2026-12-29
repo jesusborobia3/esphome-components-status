@@ -1,0 +1,825 @@
+{
+ "date": "2026-12-29",
+ "versions": [
+  "2026.11.3",
+  "2026.12.3"
+ ],
+ "run": 52561162289,
+ "rows": [
+  {
+   "id": "syssi__esphome-jk-bms",
+   "repo": "syssi/esphome-jk-bms",
+   "sha": "aeb83c249c54bd10434fc01a78d9753d385c9d04",
+   "example": "esp32-example.yaml",
+   "components": [
+    "heltec_balancer_ble",
+    "jk_balancer",
+    "jk_balancer_modbus",
+    "jk_bms",
+    "jk_bms_ble",
+    "jk_bms_display",
+    "jk_modbus"
+   ],
+   "stars": 1084,
+   "status": "builds",
+   "results": {
+    "2026.11.3": {
+     "ok": true,
+     "stage": "compile",
+     "error": ""
+    },
+    "2026.12.3": {
+     "ok": true,
+     "stage": "compile",
+     "error": ""
+    }
+   }
+  },
+  {
+   "id": "hn__bsh-home-appliances",
+   "repo": "hn/bsh-home-appliances",
+   "sha": "b1d14d1f8cbf08adc46eabc919fef149c6ec2b50",
+   "example": "bsh-dbus-wm14s750.yaml",
+   "components": [
+    "bshdbus"
+   ],
+   "stars": 657,
+   "status": "builds",
+   "results": {
+    "2026.11.3": {
+     "ok": true,
+     "stage": "compile",
+     "error": ""
+    },
+    "2026.12.3": {
+     "ok": true,
+     "stage": "compile",
+     "error": ""
+    }
+   }
+  },
+  {
+   "id": "KinDR007__VictronMPPT-ESPHOME",
+   "repo": "KinDR007/VictronMPPT-ESPHOME",
+   "sha": "d1cd8ddd9cb9cd772c604e4a02002291959bf97c",
+   "example": "debug-esp32-example.yaml",
+   "components": [
+    "victron"
+   ],
+   "stars": 420,
+   "status": "builds",
+   "results": {
+    "2026.11.3": {
+     "ok": true,
+     "stage": "compile",
+     "error": ""
+    },
+    "2026.12.3": {
+     "ok": true,
+     "stage": "compile",
+     "error": ""
+    }
+   }
+  },
+  {
+   "id": "lubeda__EspHoMaTriXv2",
+   "repo": "lubeda/EspHoMaTriXv2",
+   "sha": "3f2ee06d32e0a1762268da0202fec9f86e49ee27",
+   "example": "install/ulanzi-easy.yaml",
+   "components": [
+    "ehmtxv2"
+   ],
+   "stars": 414,
+   "status": "builds",
+   "results": {
+    "2026.11.3": {
+     "ok": true,
+     "stage": "compile",
+     "error": ""
+    },
+    "2026.12.3": {
+     "ok": true,
+     "stage": "compile",
+     "error": ""
+    }
+   }
+  },
+  {
+   "id": "syssi__esphome-jbd-bms",
+   "repo": "syssi/esphome-jbd-bms",
+   "sha": "69ff6efa830e0ec1f9acbcb6c8d8e4f2ae31a704",
+   "example": "esp32-example.yaml",
+   "components": [
+    "jbd_bms",
+    "jbd_bms_ble",
+    "jbd_bms_up",
+    "jbd_bms_up_pack",
+    "liontron_ble_adv"
+   ],
+   "stars": 275,
+   "status": "builds",
+   "results": {
+    "2026.11.3": {
+     "ok": true,
+     "stage": "compile",
+     "error": ""
+    },
+    "2026.12.3": {
+     "ok": true,
+     "stage": "compile",
+     "error": ""
+    }
+   }
+  },
+  {
+   "id": "dhewg__esphome-miot",
+   "repo": "dhewg/esphome-miot",
+   "sha": "f9adeb95322981b789816cdf8366cef40f81ecbd",
+   "example": "config/dmaker.fan.1c.yaml",
+   "components": [
+    "miot"
+   ],
+   "stars": 254,
+   "status": "builds",
+   "results": {
+    "2026.11.3": {
+     "ok": true,
+     "stage": "compile",
+     "error": ""
+    },
+    "2026.12.3": {
+     "ok": true,
+     "stage": "compile",
+     "error": ""
+    }
+   }
+  },
+  {
+   "id": "dentra__esphome-components",
+   "repo": "dentra/esphome-components",
+   "sha": "48f7450db10d35384f1b8b55d6bc8183efee9667",
+   "example": "zmai90.yaml",
+   "components": [
+    "backup",
+    "cgp",
+    "coredump",
+    "crash_info",
+    "declaration",
+    "dtu",
+    "energy_monitoring",
+    "energy_statistics",
+    "energy_tariffs",
+    "esp32_usb_dis",
+    "etl",
+    "miot",
+    "miot_cgg1",
+    "miot_cgpr1",
+    "miot_client",
+    "miot_cwbs01",
+    "miot_explorer",
+    "miot_kettle",
+    "miot_lywsd03mmc",
+    "miot_mccgq02hl",
+    "miot_mhoc303",
+    "miot_mjyd02yla",
+    "miot_motion",
+    "miot_rtcgq02lm",
+    "miot_sjws01lm",
+    "miot_sjws02lm",
+    "miot_th",
+    "miot_thermogigro",
+    "miot_toothbrush",
+    "miot_xmmfo1jqd",
+    "miot_ylai003",
+    "miot_ylkg0xyl",
+    "miot_ylxx0xyl_pair",
+    "miot_ylyk01yl",
+    "nvs",
+    "onetime_init",
+    "otax",
+    "partitions",
+    "qingping",
+    "settings",
+    "setup",
+    "startup",
+    "vport",
+    "xiaomi_account",
+    "zmai90v1"
+   ],
+   "stars": 199,
+   "status": "unclear",
+   "results": {
+    "2026.11.3": {
+     "ok": false,
+     "stage": "config",
+     "error": "Failed config\n\nwifi: [source zz_probe.yaml:29]\n\n  SSID can't be empty.\n  ssid: ''\n  password: ''\n  ap:"
+    },
+    "2026.12.3": {
+     "ok": false,
+     "stage": "config",
+     "error": "Failed config\n\nwifi: [source zz_probe.yaml:29]\n\n  SSID can't be empty.\n  ssid: ''\n  password: ''\n  ap:"
+    }
+   }
+  },
+  {
+   "id": "SmartHome-yourself__sonoff-tx-ultimate-for-esphome",
+   "repo": "SmartHome-yourself/sonoff-tx-ultimate-for-esphome",
+   "sha": "39e36ccc7c97c3d48da8a636d9dd6e92944f4925",
+   "example": "component_test.yaml",
+   "components": [
+    "tx_ultimate_touch"
+   ],
+   "stars": 162,
+   "status": "builds",
+   "results": {
+    "2026.11.3": {
+     "ok": true,
+     "stage": "compile",
+     "error": ""
+    },
+    "2026.12.3": {
+     "ok": true,
+     "stage": "compile",
+     "error": ""
+    }
+   }
+  },
+  {
+   "id": "sairon__esphome-nspanel-lovelace-ui",
+   "repo": "sairon/esphome-nspanel-lovelace-ui",
+   "sha": "30882ba986bc955a5526cb951ceebc010d6c333f",
+   "example": "examples/basic-config.yml",
+   "components": [
+    "nspanel_lovelace"
+   ],
+   "stars": 152,
+   "status": "builds",
+   "results": {
+    "2026.11.3": {
+     "ok": true,
+     "stage": "compile",
+     "error": ""
+    },
+    "2026.12.3": {
+     "ok": true,
+     "stage": "compile",
+     "error": ""
+    }
+   }
+  },
+  {
+   "id": "stas-sl__esphome-sound-level-meter",
+   "repo": "stas-sl/esphome-sound-level-meter",
+   "sha": "104ae09f4124ac4fcacb1cb2938b77cbd00679ea",
+   "example": "configs/minimal-example-config.yaml",
+   "components": [
+    "i2s",
+    "sound_level_meter"
+   ],
+   "stars": 133,
+   "status": "broke",
+   "results": {
+    "2026.11.3": {
+     "ok": true,
+     "stage": "compile",
+     "error": ""
+    },
+    "2026.12.3": {
+     "ok": false,
+     "stage": "compile",
+     "error": "/home/runner/work/_temp/repo/configs/.esphome/build/sound-level-meter/src/esphome/components/i2s/i2s.h:4:10: fatal error: driver/i2s.h: No such file or directory\n    4 | #include <driver/i2s.h>\n      |          ^~~~~~~~~~~~~~\ncompilation terminated.\n\n[1014/1049] Building CXX object esp-idf/src/CMakeFiles/__idf_src.dir/esphome/components/esp32/preferences.cpp.obj\n[1015/1049] Building CXX object esp-idf/src/CMakeFiles/__idf_src.dir/esphome/components/esp32/tzset_stubs.cpp.obj\n[1016/1049] Performing configure step for 'bootloader'"
+    }
+   }
+  },
+  {
+   "id": "eigger__espcomponents",
+   "repo": "eigger/espcomponents",
+   "sha": "7d5c70990988d6a806c1b96fd947852c173def1b",
+   "example": "components/lvgl_fx/example.yaml",
+   "components": [
+    "a2dp_speaker",
+    "axp192",
+    "bbq10_keyboard",
+    "ble_elm327",
+    "bmi270",
+    "bmm150",
+    "divoom",
+    "gps_compass",
+    "ip5306",
+    "jaalee_jht",
+    "lilygo_t_keyboard",
+    "lvgl_fx",
+    "m5unit_scales",
+    "pitch_detector",
+    "sip_client",
+    "tab5_c6_uart",
+    "tca8418_keyboard",
+    "tcp_server",
+    "uartex",
+    "ui_sound",
+    "ws_bridge"
+   ],
+   "stars": 118,
+   "status": "needs-new",
+   "results": {
+    "2026.11.3": {
+     "ok": false,
+     "stage": "config",
+     "error": "Failed config\n\nlvgl_fx: [source zz_probe.yaml:62]\n\n  Component not found: lvgl_fx.\n  id: motion_fx\n  motion:\n    fast: 120ms"
+    },
+    "2026.12.3": {
+     "ok": true,
+     "stage": "compile",
+     "error": ""
+    }
+   }
+  },
+  {
+   "id": "muxa__esphome-state-machine",
+   "repo": "muxa/esphome-state-machine",
+   "sha": "95cbf160259fcf040881b07810ad7f7aa2b24f4d",
+   "example": "toggle-example.yaml",
+   "components": [
+    "state_machine"
+   ],
+   "stars": 101,
+   "status": "builds",
+   "results": {
+    "2026.11.3": {
+     "ok": true,
+     "stage": "compile",
+     "error": ""
+    },
+    "2026.12.3": {
+     "ok": true,
+     "stage": "compile",
+     "error": ""
+    }
+   }
+  },
+  {
+   "id": "n-serrette__esphome_sd_card",
+   "repo": "n-serrette/esphome_sd_card",
+   "sha": "889073e052275aeb9e826b697efe3bbbe09f935d",
+   "example": "example.yaml",
+   "components": [
+    "sd_file_server",
+    "sd_mmc_card"
+   ],
+   "stars": 86,
+   "status": "broken",
+   "results": {
+    "2026.11.3": {
+     "ok": false,
+     "stage": "compile",
+     "error": "/home/runner/work/_temp/repo/.esphome/build/sd-card-arduino/src/esphome/components/sd_file_server/sd_file_server.cpp:18:51: error: 'get_use_address' is not a member of 'esphome::network'; did you mean 'get_use_address_to'?\n   18 |   ESP_LOGCONFIG(TAG, \"  Address: %s:%u\", network::get_use_address(), this->base_->get_port());\n      |                                                   ^~~~~~~~~~~~~~~\n/home/runner/work/_temp/repo/.esphome/build/sd-card-arduino/src/esphome/components/sd_file_server/sd_file_server.cpp: In member function 'virtual bool esphome::sd_file_server::SDFileServer::canHandle(esphome::web_server_idf::AsyncWebServerRequest*) const':\n/home/runner/work/_temp/repo/.esphome/build/sd-card-arduino/src/esphome/components/sd_file_server/sd_file_server.cpp:27:46: error: 'class esphome::web_server_idf::AsyncWebServerRequest' has no member named 'url'\n   27 |   ESP_LOGD(TAG, \"can handle %s %u\", request->url().c_str(),\n      |                                              ^~~\n/home/runner/work/_temp/repo/.esphome/build/sd-card-arduino/src/esphome/components/sd_file_server/sd_file_server.cpp:28:48: error: 'class esphome::web_server_idf::AsyncWebServerRequest' has no member named 'url'"
+    },
+    "2026.12.3": {
+     "ok": false,
+     "stage": "compile",
+     "error": "/home/runner/work/_temp/repo/.esphome/build/sd-card-arduino/src/esphome/components/sd_file_server/sd_file_server.cpp:18:51: error: 'get_use_address' is not a member of 'esphome::network'; did you mean 'get_use_address_to'?\n   18 |   ESP_LOGCONFIG(TAG, \"  Address: %s:%u\", network::get_use_address(), this->base_->get_port());\n      |                                                   ^~~~~~~~~~~~~~~\n/home/runner/work/_temp/repo/.esphome/build/sd-card-arduino/src/esphome/components/sd_file_server/sd_file_server.cpp: In member function 'virtual bool esphome::sd_file_server::SDFileServer::canHandle(esphome::web_server_idf::AsyncWebServerRequest*) const':\n/home/runner/work/_temp/repo/.esphome/build/sd-card-arduino/src/esphome/components/sd_file_server/sd_file_server.cpp:27:46: error: 'class esphome::web_server_idf::AsyncWebServerRequest' has no member named 'url'\n   27 |   ESP_LOGD(TAG, \"can handle %s %u\", request->url().c_str(),\n      |                                              ^~~\n/home/runner/work/_temp/repo/.esphome/build/sd-card-arduino/src/esphome/components/sd_file_server/sd_file_server.cpp:28:48: error: 'class esphome::web_server_idf::AsyncWebServerRequest' has no member named 'url'"
+    }
+   }
+  },
+  {
+   "id": "mguaylam__esphome-gea",
+   "repo": "mguaylam/esphome-gea",
+   "sha": "95cf5a6fa4b006b25533a4ce7a95cad749a740d4",
+   "example": "devices/oven/PTD700RSN4SS.yaml",
+   "components": [
+    "gea"
+   ],
+   "stars": 77,
+   "status": "builds",
+   "results": {
+    "2026.11.3": {
+     "ok": true,
+     "stage": "compile",
+     "error": ""
+    },
+    "2026.12.3": {
+     "ok": true,
+     "stage": "compile",
+     "error": ""
+    }
+   }
+  },
+  {
+   "id": "nliaudat__esphome_ai_component",
+   "repo": "nliaudat/esphome_ai_component",
+   "sha": "76ae260e616f543d7dfd3740f6fec9b8c24a3da2",
+   "example": "config_sample_forecast.yaml",
+   "components": [
+    "analog_gauge_reader",
+    "analog_gauge_reader_legacy",
+    "analog_gauge_reader_runner",
+    "camera",
+    "camera_decoder",
+    "camera_encoder",
+    "camera_image",
+    "const",
+    "data_collector",
+    "esp32_camera_utils",
+    "espdl_image",
+    "espdl_runtime",
+    "flash_light_controller",
+    "gauge_needle_detector",
+    "image_fill",
+    "legacy_meter_reader_tflite",
+    "meter_reader_tflite",
+    "seven_segment_ocr",
+    "ssocr_reader",
+    "ssocr_reader_legacy",
+    "ssocr_reader_runner",
+    "tflite_audio",
+    "tflite_audio_engine",
+    "tflite_audio_window",
+    "tflite_camera",
+    "tflite_ctc",
+    "tflite_detection",
+    "tflite_forecast",
+    "tflite_image",
+    "tflite_invoke_lock",
+    "tflite_memory_handler",
+    "tflite_micro_runtime",
+    "tflite_model_debug",
+    "tflite_model_io",
+    "tflite_model_loader",
+    "tflite_model_source",
+    "tflite_op_processor",
+    "tflite_output_processor",
+    "tflite_pose",
+    "tflite_segmentation",
+    "tflite_tabular",
+    "tflite_text",
+    "tflite_wake_word",
+    "tflite_waveform",
+    "value_validator"
+   ],
+   "stars": 77,
+   "status": "broken",
+   "results": {
+    "2026.11.3": {
+     "ok": false,
+     "stage": "compile",
+     "error": "TypeError: progmem_array() got an unexpected keyword argument 'align'"
+    },
+    "2026.12.3": {
+     "ok": false,
+     "stage": "compile",
+     "error": "/home/runner/work/_temp/repo/.esphome/build/sample-forecast/src/esphome/components/tflite_micro_runtime/tflite_micro_runtime.h:341:3: error: 'RateLimiter' does not name a type\n  341 |   RateLimiter<60000> setup_failed_warning_;\n      |   ^~~~~~~~~~~\n\n[1061/1099] Building CXX object esp-idf/src/CMakeFiles/__idf_src.dir/esphome/components/tflite_model_debug/model_handler_debug.cpp.obj\n[1062/1099] Building CXX object esp-idf/src/CMakeFiles/__idf_src.dir/esphome/components/tflite_micro_runtime/tflite_micro_runtime.cpp.obj\nFAILED: [code=1] esp-idf/src/CMakeFiles/__idf_src.dir/esphome/components/tflite_micro_runtime/tflite_micro_runtime.cpp.obj\n/home/runner/.cache/esphome/idf/tools/xtensa-esp-elf/esp-15.2.0_20251204/xtensa-esp-elf/bin/xtensa-esp32-elf-g++ @esp-idf/src/CMakeFiles/__idf_src.dir/esphome/components/tflite_micro_runtime/tflite_micro_runtime.cpp.obj.rsp -MD -MT esp-idf/src/CMakeFiles/__idf_src.dir/esphome/components/tflite_micro_runtime/tflite_micro_runtime.cpp.obj -MF esp-idf/src/CMakeFiles/__idf_src.dir/esphome/components/tflite_micro_runtime/tflite_micro_runtime.cpp.obj.d -o esp-idf/src/CMakeFiles/__idf_src.dir/esphome/components/tflite_micro_runtime/tflite_micro_runtime.cpp.obj -c /home/runner/work/_temp/repo/.esphome/build/sample-forecast/src/esphome/components/tflite_micro_runtime/tflite_micro_runtime.cpp"
+    }
+   }
+  },
+  {
+   "id": "lumixen__esphome-hlink-ac",
+   "repo": "lumixen/esphome-hlink-ac",
+   "sha": "f4862b8c13ae30d8fc97d99d902a6cf080fc7513",
+   "example": "build/hlink.yml",
+   "components": [
+    "hlink_ac"
+   ],
+   "stars": 70,
+   "status": "builds",
+   "results": {
+    "2026.11.3": {
+     "ok": true,
+     "stage": "compile",
+     "error": ""
+    },
+    "2026.12.3": {
+     "ok": true,
+     "stage": "compile",
+     "error": ""
+    }
+   }
+  },
+  {
+   "id": "markusg1234__ESPHome-espidf_ble_keyboard",
+   "repo": "markusg1234/ESPHome-espidf_ble_keyboard",
+   "sha": "45e71579301bb8d90d78ff565f466c38065d02cf",
+   "example": "docs/full_example.yaml",
+   "components": [
+    "espidf_ble_keyboard"
+   ],
+   "stars": 68,
+   "status": "unclear",
+   "results": {
+    "2026.11.3": {
+     "ok": false,
+     "stage": "config",
+     "error": "Failed config\n\napi: [source zz_probe.yaml:32]\n  encryption:\n\n    Invalid key format, please check it's using base64.\n    key: ***\n"
+    },
+    "2026.12.3": {
+     "ok": false,
+     "stage": "config",
+     "error": "Failed config\n\napi: [source zz_probe.yaml:32]\n  encryption:\n\n    Invalid key format, please check it's using base64.\n    key: ***\n"
+    }
+   }
+  },
+  {
+   "id": "kralonur__samsung-washer-monitor-esphome",
+   "repo": "kralonur/samsung-washer-monitor-esphome",
+   "sha": "b94af45e2e81777cf4cd7cfb313acc7bb4af063a",
+   "example": "firmware/washer.yaml",
+   "components": [
+    "samsung_washer"
+   ],
+   "stars": 57,
+   "status": "builds",
+   "results": {
+    "2026.11.3": {
+     "ok": true,
+     "stage": "compile",
+     "error": ""
+    },
+    "2026.12.3": {
+     "ok": true,
+     "stage": "compile",
+     "error": ""
+    }
+   }
+  },
+  {
+   "id": "gizmo-boss__esphome-lvgl-dashboard",
+   "repo": "gizmo-boss/esphome-lvgl-dashboard",
+   "sha": "62d945157c95f076dddeff180b28cae8d11d56aa",
+   "example": "device.yaml",
+   "components": [
+    "axs15231_frame"
+   ],
+   "stars": 35,
+   "status": "unclear",
+   "results": {
+    "2026.11.3": {
+     "ok": false,
+     "stage": "config",
+     "error": "Failed config\n\nesphome: [source zz_probe.yaml:2]\n\n  'name' is a required option for [esphome].\n  platformio_options:\n    upload_speed: 921600\n"
+    },
+    "2026.12.3": {
+     "ok": false,
+     "stage": "config",
+     "error": "Failed config\n\nesphome: [source zz_probe.yaml:2]\n\n  'name' is a required option for [esphome].\n  platformio_options:\n    upload_speed: 921600\n"
+    }
+   }
+  },
+  {
+   "id": "akrabi__hisense_ac_esphome",
+   "repo": "akrabi/hisense_ac_esphome",
+   "sha": "96366c8ddc45c4f62ccf127dcaf94cbdf9420bd8",
+   "example": "tests/full.yaml",
+   "components": [
+    "hisense_ac"
+   ],
+   "stars": 34,
+   "status": "builds",
+   "results": {
+    "2026.11.3": {
+     "ok": true,
+     "stage": "compile",
+     "error": ""
+    },
+    "2026.12.3": {
+     "ok": true,
+     "stage": "compile",
+     "error": ""
+    }
+   }
+  },
+  {
+   "id": "nebulous__esphome-uart-link",
+   "repo": "nebulous/esphome-uart-link",
+   "sha": "9c45e71b2f80982463045a089f944617f835a49b",
+   "example": "tests/compile/esp8266.yaml",
+   "components": [
+    "uart_bridge",
+    "uart_common",
+    "uart_tcp_client",
+    "uart_tcp_server"
+   ],
+   "stars": 31,
+   "status": "builds",
+   "results": {
+    "2026.11.3": {
+     "ok": true,
+     "stage": "compile",
+     "error": ""
+    },
+    "2026.12.3": {
+     "ok": true,
+     "stage": "compile",
+     "error": ""
+    }
+   }
+  },
+  {
+   "id": "hn__esphome-its-g5",
+   "repo": "hn/esphome-its-g5",
+   "sha": "5705a97d5c37650f65fab0c598c81476e029717e",
+   "example": "its-g5-opentrafficmap.yaml",
+   "components": [
+    "its_g5_receiver"
+   ],
+   "stars": 30,
+   "status": "builds",
+   "results": {
+    "2026.11.3": {
+     "ok": true,
+     "stage": "compile",
+     "error": ""
+    },
+    "2026.12.3": {
+     "ok": true,
+     "stage": "compile",
+     "error": ""
+    }
+   }
+  },
+  {
+   "id": "andrewbackway__esphome-dometic_cfx_ble",
+   "repo": "andrewbackway/esphome-dometic_cfx_ble",
+   "sha": "856a5466d42198e51d6441a7b71dacf66f10a26b",
+   "example": "example.yaml",
+   "components": [
+    "dometic_cfx_ble"
+   ],
+   "stars": 16,
+   "status": "builds",
+   "results": {
+    "2026.11.3": {
+     "ok": true,
+     "stage": "compile",
+     "error": ""
+    },
+    "2026.12.3": {
+     "ok": true,
+     "stage": "compile",
+     "error": ""
+    }
+   }
+  },
+  {
+   "id": "pletch__esphome-vistaECP-idf",
+   "repo": "pletch/esphome-vistaECP-idf",
+   "sha": "067407e1f183810801c7af9303c5e175b1b0936e",
+   "example": "vista-ecp-idf.yaml",
+   "components": [
+    "vista_alarm_panel"
+   ],
+   "stars": 14,
+   "status": "builds",
+   "results": {
+    "2026.11.3": {
+     "ok": true,
+     "stage": "compile",
+     "error": ""
+    },
+    "2026.12.3": {
+     "ok": true,
+     "stage": "compile",
+     "error": ""
+    }
+   }
+  },
+  {
+   "id": "ananyevgv__esphome-vindriktning-ikea",
+   "repo": "ananyevgv/esphome-vindriktning-ikea",
+   "sha": "11f117f5949223d292c6caa4f507c6ffd262db1b",
+   "example": "old/ikea-circle-new.yaml",
+   "components": [
+    "pm1006k"
+   ],
+   "stars": 9,
+   "status": "unclear",
+   "results": {
+    "2026.11.3": {
+     "ok": false,
+     "stage": "config",
+     "error": "Failed config\n\napi: [source zz_probe.yaml:25]\n\n  The 'password' option has been removed in ESPHome 2026.1.0.\n  Password authentication was deprecated in May 2022.\n  Please migrate to encryption for secure API communication:\n"
+    },
+    "2026.12.3": {
+     "ok": false,
+     "stage": "config",
+     "error": "Failed config\n\napi: [source zz_probe.yaml:25]\n\n  The 'password' option has been removed in ESPHome 2026.1.0.\n  Password authentication was deprecated in May 2022.\n  Please migrate to encryption for secure API communication:\n"
+    }
+   }
+  },
+  {
+   "id": "memphi2__ESPHome-Yamaha-Serial",
+   "repo": "memphi2/ESPHome-Yamaha-Serial",
+   "sha": "057aefc81104ce7d47ba88340ff0a8cb31df60bb",
+   "example": "examples/yamaha_rx_v_full.yaml",
+   "components": [
+    "yamaha_serial"
+   ],
+   "stars": 7,
+   "status": "builds",
+   "results": {
+    "2026.11.3": {
+     "ok": true,
+     "stage": "compile",
+     "error": ""
+    },
+    "2026.12.3": {
+     "ok": true,
+     "stage": "compile",
+     "error": ""
+    }
+   }
+  },
+  {
+   "id": "Bjk8kds__esphome-winsen-co-sensor",
+   "repo": "Bjk8kds/esphome-winsen-co-sensor",
+   "sha": "09e3819de59f20e2fb2c3a40a551cea947b632d3",
+   "example": "example/ze730_co/ze730_co_example.yaml",
+   "components": [
+    "ze07_co",
+    "ze15_co",
+    "ze730_co"
+   ],
+   "stars": 6,
+   "status": "builds",
+   "results": {
+    "2026.11.3": {
+     "ok": true,
+     "stage": "compile",
+     "error": ""
+    },
+    "2026.12.3": {
+     "ok": true,
+     "stage": "compile",
+     "error": ""
+    }
+   }
+  },
+  {
+   "id": "andrewbackway__esphome-dometic_cfx_wifi",
+   "repo": "andrewbackway/esphome-dometic_cfx_wifi",
+   "sha": "ebedc516c17705e3135297812a4d9540a722ebbe",
+   "example": "example.yaml",
+   "components": [
+    "dometic_cfx3_wifi"
+   ],
+   "stars": 6,
+   "status": "unclear",
+   "results": {
+    "2026.11.3": {
+     "ok": false,
+     "stage": "config",
+     "error": "Failed config\n\ndometic-cfx3-wifi: [source zz_probe.yaml:19]\n\n  Component not found: dometic-cfx3-wifi.\n  host: 10.1.0.55\n  cooler_power:\n    name: CFX Power"
+    },
+    "2026.12.3": {
+     "ok": false,
+     "stage": "config",
+     "error": "Failed config\n\ndometic-cfx3-wifi: [source zz_probe.yaml:19]\n\n  Component not found: dometic-cfx3-wifi.\n  host: 10.1.0.55\n  cooler_power:\n    name: CFX Power"
+    }
+   }
+  },
+  {
+   "id": "andrastakacs__hunter-remote",
+   "repo": "andrastakacs/hunter-remote",
+   "sha": "7747cefb5a93cfda3d3d6dea0a6cca10955eef67",
+   "example": "example_d1mini_base.yaml",
+   "components": [
+    "hunter_remote"
+   ],
+   "stars": 5,
+   "status": "unclear",
+   "results": {
+    "2026.11.3": {
+     "ok": false,
+     "stage": "prepare",
+     "error": "ScannerError('while scanning for the next token', None, \"found character '\\\\t' that cannot start any token\", <yaml.error.Mark object at 0x7fbdbba572c0>)"
+    },
+    "2026.12.3": {
+     "ok": false,
+     "stage": "prepare",
+     "error": "ScannerError('while scanning for the next token', None, \"found character '\\\\t' that cannot start any token\", <yaml.error.Mark object at 0x7f51810573b0>)"
+    }
+   }
+  },
+  {
+   "id": "BetaHydri__esphome-mpu9250",
+   "repo": "BetaHydri/esphome-mpu9250",
+   "sha": "a125be64b48dc8c6ac511b8cdca041680f3ba106",
+   "example": "example.yaml",
+   "components": [
+    "mpu9250"
+   ],
+   "stars": 3,
+   "status": "builds",
+   "results": {
+    "2026.11.3": {
+     "ok": true,
+     "stage": "compile",
+     "error": ""
+    },
+    "2026.12.3": {
+     "ok": true,
+     "stage": "compile",
+     "error": ""
+    }
+   }
+  }
+ ]
+}
