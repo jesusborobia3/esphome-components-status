@@ -46,7 +46,7 @@ def component_names(paths):
 def main(limit):
     seen = {}
     for topic in TOPICS:
-        url = f"https://api.github.com/search/repositories?q=topic:{topic}+pushed:>2025-12-29&sort=stars&per_page=50"
+        url = f"https://api.github.com/search/repositories?q=topic:{topic}+pushed:>2025-12-29&sort=stars&per_page=100"
         for repo in api(url)["items"]:
             if not (repo["fork"] or repo["archived"]):
                 seen[repo["full_name"]] = repo

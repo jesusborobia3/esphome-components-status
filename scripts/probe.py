@@ -62,6 +62,15 @@ def dummy_secret(name):
     return "dummy-value-123"
 
 
+def secrets_for(texts):
+    """A dummy value for every !secret name; API encryption keys have to be base64 whatever they are called."""
+    names, keys = set(), set()
+    for text in texts:
+        names.update(re.findall(r"!secret\s+['\"]?([\w-]+)", text))
+        keys.update(re.findall(r"^\s*key:\s*!secret\s+['\"]?([\w-]+)", text, re.M))
+    return {n: dummy_secret("key" if n in keys else n) for n in sorted(names)}
+
+
 def rewrite(text, components_dir):
     """Point external_components at the checked-out sources."""
     config = yaml.load(text, Loader=Loader)
@@ -90,10 +99,8 @@ def main(component_id, repo_dir):
     entry = next(c for c in json.loads((ROOT / "data/components.json").read_text()) if c["id"] == component_id)
     repo = Path(repo_dir).resolve()
     example = repo / entry["example"]
-    names = set()
-    for path in repo.rglob("*.y*ml"):
-        names.update(re.findall(r"!secret\s+['\"]?([\w-]+)", path.read_text(errors="replace")))
-    secrets = yaml.safe_dump({n: dummy_secret(n) for n in sorted(names)}) if names else "{}\n"
+    found = secrets_for(p.read_text(errors="replace") for p in repo.rglob("*.y*ml"))
+    secrets = yaml.safe_dump(found) if found else "{}\n"
     (example.parent / "secrets.yaml").write_text(secrets)
     target = example.parent / "zz_probe.yaml"
     target.write_text(rewrite(example.read_text(), repo / "components"))

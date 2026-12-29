@@ -1,3 +1,4 @@
+import base64
 import sys
 import unittest
 from pathlib import Path
@@ -49,6 +50,14 @@ class ProbeTest(unittest.TestCase):
     def test_error_excerpt_prefers_compiler_error(self):
         out = "fatal: gitfile does not point to a valid repository: x\nFailed to foo\nfoo.cpp:1: error: bad"
         self.assertTrue(probe.error_excerpt(out).startswith("foo.cpp:1"))
+
+
+@unittest.skipIf(probe is None, "PyYAML not installed")
+class SecretsTest(unittest.TestCase):
+    def test_api_key_secret_is_base64_even_with_another_name(self):
+        found = probe.secrets_for(["api:\n  encryption:\n    key: !secret ha_noise\nwifi:\n  ssid: !secret wifi_name\n"])
+        self.assertEqual(len(base64.b64decode(found["ha_noise"], validate=True)), 32)
+        self.assertEqual(found["wifi_name"], "dummy-value-123")
 
 
 if __name__ == "__main__":

@@ -112,7 +112,51 @@
   "owner already sampled"
  ],
  [
+  "anton-malakhov/esphome_webcam",
+  "no complete example"
+ ],
+ [
+  "muart-group/esphome-components",
+  "no complete example"
+ ],
+ [
+  "bernikr/esphome-wienernetze-smartmeter",
+  "no complete example"
+ ],
+ [
+  "syssi/esphome-tianpower-bms",
+  "owner already sampled"
+ ],
+ [
+  "mvroosmalen1970/ESPHome-Duepi",
+  "no components/ directory"
+ ],
+ [
+  "patagonaa/esphome-daly-hkms-bms",
+  "no complete example"
+ ],
+ [
+  "Rohja/esphome-xiaomi-smart-pet-fountain",
+  "no components/ directory"
+ ],
+ [
+  "syssi/esphome-virtual-can-bms",
+  "owner already sampled"
+ ],
+ [
   "Flo-R1der/ESPHome_RGB-Status-LED_Package",
+  "no complete example"
+ ],
+ [
+  "syssi/esphome-basen-bms",
+  "owner already sampled"
+ ],
+ [
+  "syssi/esphome-jnge-mppt-controller",
+  "owner already sampled"
+ ],
+ [
+  "alaltitov/esphome",
   "no complete example"
  ],
  [
@@ -120,8 +164,28 @@
   "no components/ directory"
  ],
  [
+  "hn/esphome-mbus",
+  "owner already sampled"
+ ],
+ [
   "pavlov-net/ddp-esphome",
   "no components/ directory"
+ ],
+ [
+  "syssi/esphome-evse-wallbox",
+  "owner already sampled"
+ ],
+ [
+  "stefslon/esphome-thermoworks-smoke",
+  "no components/ directory"
+ ],
+ [
+  "swifty99/linbus",
+  "no components/ directory"
+ ],
+ [
+  "andrewjswan/matrix-lamp",
+  "no complete example"
  ],
  [
   "seb5594/ESPHome-Broadlink-RM4-Remote-Firmware",
@@ -132,8 +196,24 @@
   "no components/ directory"
  ],
  [
+  "chickymonkey/Esp-rtsp-stream",
+  "no complete example"
+ ],
+ [
+  "hostcc/esphome-component-dynamic-on-time",
+  "no complete example"
+ ],
+ [
   "pavlov-net/lvgl-page-manager",
   "no components/ directory"
+ ],
+ [
+  "bgewehr/openeebus-esphome",
+  "no complete example"
+ ],
+ [
+  "patagonaa/esphome-daly-hkms-bms-can",
+  "no complete example"
  ],
  [
   "pavlov-net/lvgl-canvas-fx",
@@ -150,5 +230,57 @@
  [
   "andrewbackway/esphome-bm6_ble",
   "owner already sampled"
+ ],
+ [
+  "itconor/esphome-cst3530",
+  "no complete example"
+ ],
+ [
+  "andrewbackway/esphome-netgear-m5",
+  "owner already sampled"
+ ],
+ [
+  "andrewbackway/esphome-webserver-listcomponents",
+  "owner already sampled"
+ ],
+ [
+  "rtyle/ping4pow",
+  "no complete example"
+ ],
+ [
+  "sylphrena0/esphome-custom-web-server",
+  "no complete example"
+ ],
+ [
+  "Bjk8kds/esphome-co-sensor",
+  "no complete example"
+ ],
+ [
+  "Fox-Red-Labs/esphome-ti",
+  "no complete example"
+ ],
+ [
+  "H3wastooshort/esphome_AT42QT",
+  "no complete example"
+ ],
+ [
+  "ch155260/esphome-gy39",
+  "no complete example"
+ ],
+ [
+  "jb1228/esphome-sendspin-multi-client",
+  "no components/ directory"
+ ],
+ [
+  "maringeph/esphome-custom-components",
+  "no complete example"
+ ],
+ [
+  "plplaaa2/esphome_mtp40f",
+  "no components/ directory"
+ ],
+ [
+  "rohbags/heltec_bct50a_esphome",
+  "no components/ directory"
  ]
 ]
