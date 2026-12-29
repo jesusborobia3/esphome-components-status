@@ -53,7 +53,7 @@ def dummy_secret(name):
     low = name.lower()
     if "mac" in low:
         return "AA:BB:CC:DD:EE:FF"
-    if "encrypt" in low or ("api" in low and "key" in low):
+    if "encrypt" in low or "key" in low:
         return base64.b64encode(bytes(range(32))).decode()
     if "port" in low:
         return "1883"
@@ -71,9 +71,13 @@ def rewrite(text, components_dir):
 
 def error_excerpt(output):
     lines = [re.sub(r"\x1b\[[0-9;]*m", "", l).rstrip() for l in output.splitlines()]
-    hits = [i for i, l in enumerate(lines) if re.search(r"(\berror\b|Error:|fatal|Failed config|\[FAILED\])", l, re.I)]
-    chosen = lines[hits[0]:hits[0] + 8] if hits else lines[-8:]
-    return "\n".join(chosen)[:1500]
+    # ESPHome's framework checkout prints this "fatal:" on successful builds too.
+    lines = [l for l in lines if "gitfile does not point to a valid repository" not in l]
+    for pattern in (r"\berror:|undefined reference", r"Failed config|Error:|fatal:|\[FAILED\]|\berror\b"):
+        hits = [i for i, l in enumerate(lines) if re.search(pattern, l, re.I)]
+        if hits:
+            return "\n".join(lines[hits[0]:hits[0] + 8])[:1500]
+    return "\n".join(lines[-8:])[:1500]
 
 
 def run(cmd, cwd):

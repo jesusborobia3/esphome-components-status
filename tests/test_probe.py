@@ -46,6 +46,10 @@ class ProbeTest(unittest.TestCase):
     def test_error_excerpt(self):
         self.assertTrue(probe.error_excerpt("ok\nfoo.cpp:1: error: bad\nmore").startswith("foo.cpp:1: error"))
 
+    def test_error_excerpt_prefers_compiler_error(self):
+        out = "fatal: gitfile does not point to a valid repository: x\nFailed to foo\nfoo.cpp:1: error: bad"
+        self.assertTrue(probe.error_excerpt(out).startswith("foo.cpp:1"))
+
 
 if __name__ == "__main__":
     unittest.main()

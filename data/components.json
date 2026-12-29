@@ -134,18 +134,6 @@
   "stars": 162
  },
  {
-  "id": "syssi__esphome-pipsolar",
-  "repo": "syssi/esphome-pipsolar",
-  "sha": "0dc1acf8b120dcf085de3490886dd9ad6b10b4f2",
-  "example": "esp32-pi18-example.yaml",
-  "components": [
-   "pi18",
-   "pip2424mse1",
-   "pip8048"
-  ],
-  "stars": 162
- },
- {
   "id": "sairon__esphome-nspanel-lovelace-ui",
   "repo": "sairon/esphome-nspanel-lovelace-ui",
   "sha": "30882ba986bc955a5526cb951ceebc010d6c333f",
@@ -165,20 +153,6 @@
    "sound_level_meter"
   ],
   "stars": 133
- },
- {
-  "id": "syssi__esphome-seplos-bms",
-  "repo": "syssi/esphome-seplos-bms",
-  "sha": "51e0aeddabb0a5d64c7a71f6b934e3baf4550740",
-  "example": "esp32-example.yaml",
-  "components": [
-   "seplos_bms",
-   "seplos_bms_ble",
-   "seplos_bms_v3_ble",
-   "seplos_bms_v3_ble_pack",
-   "seplos_modbus"
-  ],
-  "stars": 125
  },
  {
   "id": "eigger__espcomponents",
@@ -211,30 +185,6 @@
   "stars": 118
  },
  {
-  "id": "syssi__esphome-atorch-dl24",
-  "repo": "syssi/esphome-atorch-dl24",
-  "sha": "945acaf6cc33603b3d6ff14a2ea5f4050cb0ca35",
-  "example": "esp32-ac-meter-example.yaml",
-  "components": [
-   "atorch_dl24"
-  ],
-  "stars": 113
- },
- {
-  "id": "syssi__esphome-soyosource-gtn-virtual-meter",
-  "repo": "syssi/esphome-soyosource-gtn-virtual-meter",
-  "sha": "1d541a8b6c22214892c4be6c7d59d1c70987f065",
-  "example": "esp32-example.yaml",
-  "components": [
-   "soyosource_display",
-   "soyosource_inverter",
-   "soyosource_inverter_emulator",
-   "soyosource_modbus",
-   "soyosource_virtual_meter"
-  ],
-  "stars": 102
- },
- {
   "id": "muxa__esphome-state-machine",
   "repo": "muxa/esphome-state-machine",
   "sha": "95cbf160259fcf040881b07810ad7f7aa2b24f4d",
@@ -254,29 +204,6 @@
    "sd_mmc_card"
   ],
   "stars": 86
- },
- {
-  "id": "syssi__esphome-ant-bms",
-  "repo": "syssi/esphome-ant-bms",
-  "sha": "f524d91756c7f981d133f6f83763c2fb7f367c2f",
-  "example": "esp32-example.yaml",
-  "components": [
-   "ant_bms",
-   "ant_bms_ble",
-   "ant_bms_old",
-   "ant_bms_old_ble"
-  ],
-  "stars": 86
- },
- {
-  "id": "syssi__esphome-apc-ups",
-  "repo": "syssi/esphome-apc-ups",
-  "sha": "f43c0845d01761d2762408328896afa40eeafe66",
-  "example": "esp32-example.yaml",
-  "components": [
-   "apc_ups"
-  ],
-  "stars": 83
  },
  {
   "id": "mguaylam__esphome-gea",
@@ -373,40 +300,6 @@
   "stars": 57
  },
  {
-  "id": "syssi__esphome-daly-bms",
-  "repo": "syssi/esphome-daly-bms",
-  "sha": "f4f18489967b2393700e18f70bcc340a71bec761",
-  "example": "esp32-ble-example.yaml",
-  "components": [
-   "daly_bms_ble"
-  ],
-  "stars": 52
- },
- {
-  "id": "syssi__esphome-solax-x1-mini",
-  "repo": "syssi/esphome-solax-x1-mini",
-  "sha": "9313bff2a72f67554c7e3be6963ef23abf1bad3c",
-  "example": "esp32-example.yaml",
-  "components": [
-   "solax_meter_gateway",
-   "solax_meter_modbus",
-   "solax_modbus",
-   "solax_x1_mini"
-  ],
-  "stars": 42
- },
- {
-  "id": "syssi__esphome-dps",
-  "repo": "syssi/esphome-dps",
-  "sha": "e4697e733cfc9f910eb01b1c0fcac88c43283a1c",
-  "example": "esp32-example.yaml",
-  "components": [
-   "dps",
-   "lazy_limiter"
-  ],
-  "stars": 37
- },
- {
   "id": "gizmo-boss__esphome-lvgl-dashboard",
   "repo": "gizmo-boss/esphome-lvgl-dashboard",
   "sha": "62d945157c95f076dddeff180b28cae8d11d56aa",
@@ -438,5 +331,97 @@
    "uart_tcp_server"
   ],
   "stars": 31
+ },
+ {
+  "id": "hn__esphome-its-g5",
+  "repo": "hn/esphome-its-g5",
+  "sha": "5705a97d5c37650f65fab0c598c81476e029717e",
+  "example": "its-g5-opentrafficmap.yaml",
+  "components": [
+   "its_g5_receiver"
+  ],
+  "stars": 30
+ },
+ {
+  "id": "andrewbackway__esphome-dometic_cfx_ble",
+  "repo": "andrewbackway/esphome-dometic_cfx_ble",
+  "sha": "856a5466d42198e51d6441a7b71dacf66f10a26b",
+  "example": "example.yaml",
+  "components": [
+   "dometic_cfx_ble"
+  ],
+  "stars": 16
+ },
+ {
+  "id": "pletch__esphome-vistaECP-idf",
+  "repo": "pletch/esphome-vistaECP-idf",
+  "sha": "b71071b84476d3349466df54a638799a573e0db5",
+  "example": "vista-ecp-idf.yaml",
+  "components": [
+   "vista_alarm_panel"
+  ],
+  "stars": 14
+ },
+ {
+  "id": "ananyevgv__esphome-vindriktning-ikea",
+  "repo": "ananyevgv/esphome-vindriktning-ikea",
+  "sha": "11f117f5949223d292c6caa4f507c6ffd262db1b",
+  "example": "old/ikea-circle-new.yaml",
+  "components": [
+   "pm1006k"
+  ],
+  "stars": 9
+ },
+ {
+  "id": "memphi2__ESPHome-Yamaha-Serial",
+  "repo": "memphi2/ESPHome-Yamaha-Serial",
+  "sha": "057aefc81104ce7d47ba88340ff0a8cb31df60bb",
+  "example": "examples/yamaha_rx_v_full.yaml",
+  "components": [
+   "yamaha_serial"
+  ],
+  "stars": 7
+ },
+ {
+  "id": "Bjk8kds__esphome-winsen-co-sensor",
+  "repo": "Bjk8kds/esphome-winsen-co-sensor",
+  "sha": "09e3819de59f20e2fb2c3a40a551cea947b632d3",
+  "example": "example/ze730_co/ze730_co_example.yaml",
+  "components": [
+   "ze07_co",
+   "ze15_co",
+   "ze730_co"
+  ],
+  "stars": 6
+ },
+ {
+  "id": "andrewbackway__esphome-dometic_cfx_wifi",
+  "repo": "andrewbackway/esphome-dometic_cfx_wifi",
+  "sha": "ebedc516c17705e3135297812a4d9540a722ebbe",
+  "example": "example.yaml",
+  "components": [
+   "dometic_cfx3_wifi"
+  ],
+  "stars": 6
+ },
+ {
+  "id": "andrastakacs__hunter-remote",
+  "repo": "andrastakacs/hunter-remote",
+  "sha": "7747cefb5a93cfda3d3d6dea0a6cca10955eef67",
+  "example": "example_d1mini_base.yaml",
+  "components": [
+   "hunter_remote"
+  ],
+  "stars": 5
+ },
+ {
+  "id": "BetaHydri__esphome-mpu9250",
+  "repo": "BetaHydri/esphome-mpu9250",
+  "sha": "a125be64b48dc8c6ac511b8cdca041680f3ba106",
+  "example": "example.yaml",
+  "components": [
+   "mpu9250"
+  ],
+  "stars": 3
  }
 ]

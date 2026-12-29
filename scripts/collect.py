@@ -7,6 +7,7 @@ import urllib.request
 from pathlib import Path
 
 TOPICS = ["esphome-component", "esphome-external-component", "esphome-components"]
+PER_OWNER = 2  # so one prolific author does not decide the figures
 SKIP = re.compile(r"(^|/)(\.github|\.vscode|secrets|tests?/fixtures)(/|\.|$)")
 
 
@@ -54,6 +55,9 @@ def main(limit):
         if len(picked) == limit:
             break
         name = repo["full_name"]
+        if sum(p["repo"].split("/")[0] == name.split("/")[0] for p in picked) == PER_OWNER:
+            skipped.append([name, "owner already sampled"])
+            continue
         branch = urllib.request.quote(repo["default_branch"])
         sha = api(f"https://api.github.com/repos/{name}/commits/{branch}")["sha"]
         paths = [t["path"] for t in api(f"https://api.github.com/repos/{name}/git/trees/{sha}?recursive=1")["tree"]

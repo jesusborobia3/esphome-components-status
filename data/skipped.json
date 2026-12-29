@@ -20,6 +20,10 @@
   "no complete example"
  ],
  [
+  "syssi/esphome-pipsolar",
+  "owner already sampled"
+ ],
+ [
   "igiannakas/mmWave-Presense-Sensor-D1-Mini-DFRobot-",
   "no components/ directory"
  ],
@@ -28,16 +32,36 @@
   "no complete example"
  ],
  [
+  "syssi/esphome-seplos-bms",
+  "owner already sampled"
+ ],
+ [
+  "syssi/esphome-atorch-dl24",
+  "owner already sampled"
+ ],
+ [
+  "syssi/esphome-soyosource-gtn-virtual-meter",
+  "owner already sampled"
+ ],
+ [
   "syssi/esphome-pace-bms",
-  "no components/ directory"
+  "owner already sampled"
  ],
  [
   "genestealer/everblu-meters-esp8266-improved",
   "no components/ directory"
  ],
  [
+  "syssi/esphome-ant-bms",
+  "owner already sampled"
+ ],
+ [
   "hberntsen/mhi-ac-ctrl-esp32",
   "no components/ directory"
+ ],
+ [
+  "syssi/esphome-apc-ups",
+  "owner already sampled"
  ],
  [
   "mill1000/esphome-winix-c545",
@@ -60,6 +84,10 @@
   "no complete example"
  ],
  [
+  "syssi/esphome-daly-bms",
+  "owner already sampled"
+ ],
+ [
   "jjohnsen/esphome-altherma",
   "no complete example"
  ],
@@ -70,5 +98,57 @@
  [
   "dentra/esphome-ewh",
   "no complete example"
+ ],
+ [
+  "syssi/esphome-solax-x1-mini",
+  "owner already sampled"
+ ],
+ [
+  "syssi/esphome-dps",
+  "owner already sampled"
+ ],
+ [
+  "syssi/esphome-votronic",
+  "owner already sampled"
+ ],
+ [
+  "Flo-R1der/ESPHome_RGB-Status-LED_Package",
+  "no complete example"
+ ],
+ [
+  "n-IA-hane/esphome-voip-stack",
+  "no components/ directory"
+ ],
+ [
+  "pavlov-net/ddp-esphome",
+  "no components/ directory"
+ ],
+ [
+  "seb5594/ESPHome-Broadlink-RM4-Remote-Firmware",
+  "no components/ directory"
+ ],
+ [
+  "ananyevgv/esphome-ujin",
+  "no components/ directory"
+ ],
+ [
+  "pavlov-net/lvgl-page-manager",
+  "no components/ directory"
+ ],
+ [
+  "pavlov-net/lvgl-canvas-fx",
+  "no components/ directory"
+ ],
+ [
+  "luigi-pi/fingerprint_fpc2532",
+  "no components/ directory"
+ ],
+ [
+  "n-IA-hane/esphome-runtime-controller",
+  "no components/ directory"
+ ],
+ [
+  "andrewbackway/esphome-bm6_ble",
+  "owner already sampled"
  ]
 ]
