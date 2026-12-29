@@ -4,7 +4,7 @@
   "2026.11.3",
   "2026.12.3"
  ],
- "run": 52567347851,
+ "run": 52575787731,
  "rows": [
   {
    "id": "syssi__esphome-jk-bms",
@@ -24,11 +24,13 @@
    "status": "builds",
    "results": {
     "2026.11.3": {
+     "example": "esp32-example.yaml",
      "ok": true,
      "stage": "compile",
      "error": ""
     },
     "2026.12.3": {
+     "example": "esp32-example.yaml",
      "ok": true,
      "stage": "compile",
      "error": ""
@@ -47,11 +49,13 @@
    "status": "builds",
    "results": {
     "2026.11.3": {
+     "example": "bsh-dbus-wm14s750.yaml",
      "ok": true,
      "stage": "compile",
      "error": ""
     },
     "2026.12.3": {
+     "example": "bsh-dbus-wm14s750.yaml",
      "ok": true,
      "stage": "compile",
      "error": ""
@@ -70,11 +74,13 @@
    "status": "builds",
    "results": {
     "2026.11.3": {
+     "example": "debug-esp32-example.yaml",
      "ok": true,
      "stage": "compile",
      "error": ""
     },
     "2026.12.3": {
+     "example": "debug-esp32-example.yaml",
      "ok": true,
      "stage": "compile",
      "error": ""
@@ -93,11 +99,13 @@
    "status": "builds",
    "results": {
     "2026.11.3": {
+     "example": "install/ulanzi-easy.yaml",
      "ok": true,
      "stage": "compile",
      "error": ""
     },
     "2026.12.3": {
+     "example": "install/ulanzi-easy.yaml",
      "ok": true,
      "stage": "compile",
      "error": ""
@@ -120,11 +128,13 @@
    "status": "builds",
    "results": {
     "2026.11.3": {
+     "example": "esp32-example.yaml",
      "ok": true,
      "stage": "compile",
      "error": ""
     },
     "2026.12.3": {
+     "example": "esp32-example.yaml",
      "ok": true,
      "stage": "compile",
      "error": ""
@@ -143,11 +153,13 @@
    "status": "builds",
    "results": {
     "2026.11.3": {
+     "example": "config/dmaker.fan.1c.yaml",
      "ok": true,
      "stage": "compile",
      "error": ""
     },
     "2026.12.3": {
+     "example": "config/dmaker.fan.1c.yaml",
      "ok": true,
      "stage": "compile",
      "error": ""
@@ -210,11 +222,13 @@
    "status": "unclear",
    "results": {
     "2026.11.3": {
+     "example": "zmai90.yaml",
      "ok": false,
      "stage": "config",
      "error": "Failed config\n\nwifi: [source zz_probe.yaml:29]\n\n  SSID can't be empty.\n  ssid: ''\n  password: ''\n  ap:"
     },
     "2026.12.3": {
+     "example": "zmai90.yaml",
      "ok": false,
      "stage": "config",
      "error": "Failed config\n\nwifi: [source zz_probe.yaml:29]\n\n  SSID can't be empty.\n  ssid: ''\n  password: ''\n  ap:"
@@ -233,11 +247,13 @@
    "status": "builds",
    "results": {
     "2026.11.3": {
+     "example": "component_test.yaml",
      "ok": true,
      "stage": "compile",
      "error": ""
     },
     "2026.12.3": {
+     "example": "component_test.yaml",
      "ok": true,
      "stage": "compile",
      "error": ""
@@ -256,11 +272,13 @@
    "status": "builds",
    "results": {
     "2026.11.3": {
+     "example": "examples/basic-config.yml",
      "ok": true,
      "stage": "compile",
      "error": ""
     },
     "2026.12.3": {
+     "example": "examples/basic-config.yml",
      "ok": true,
      "stage": "compile",
      "error": ""
@@ -280,14 +298,16 @@
    "status": "broke",
    "results": {
     "2026.11.3": {
+     "example": "configs/minimal-example-config.yaml",
      "ok": true,
      "stage": "compile",
      "error": ""
     },
     "2026.12.3": {
+     "example": "configs/minimal-example-config.yaml",
      "ok": false,
      "stage": "compile",
-     "error": "/home/runner/work/_temp/repo/configs/.esphome/build/sound-level-meter/src/esphome/components/i2s/i2s.h:4:10: fatal error: driver/i2s.h: No such file or directory\n    4 | #include <driver/i2s.h>\n      |          ^~~~~~~~~~~~~~\ncompilation terminated.\n\n[1015/1049] Building CXX object esp-idf/src/CMakeFiles/__idf_src.dir/esphome/components/esp32/throw_stubs.cpp.obj\n[1016/1049] Building CXX object esp-idf/src/CMakeFiles/__idf_src.dir/esphome/components/esp32/preferences.cpp.obj\n[1017/1049] Building CXX object esp-idf/src/CMakeFiles/__idf_src.dir/esphome/components/esp32/vasprintf_stubs.cpp.obj"
+     "error": "/home/runner/work/_temp/repo/configs/.esphome/build/sound-level-meter/src/esphome/components/i2s/i2s.h:4:10: fatal error: driver/i2s.h: No such file or directory\n    4 | #include <driver/i2s.h>\n      |          ^~~~~~~~~~~~~~\ncompilation terminated.\n\n[1015/1049] Building CXX object esp-idf/src/CMakeFiles/__idf_src.dir/esphome/components/esp32/throw_stubs.cpp.obj\n[1016/1049] Building CXX object esp-idf/src/CMakeFiles/__idf_src.dir/esphome/components/esp32/vasprintf_stubs.cpp.obj\n[1017/1049] Building CXX object esp-idf/src/CMakeFiles/__idf_src.dir/esphome/components/esp32/tzset_stubs.cpp.obj"
     }
    }
   },
@@ -323,11 +343,13 @@
    "status": "needs-new",
    "results": {
     "2026.11.3": {
+     "example": "components/lvgl_fx/example.yaml",
      "ok": false,
      "stage": "config",
      "error": "Failed config\n\nlvgl_fx: [source zz_probe.yaml:62]\n\n  Component not found: lvgl_fx.\n  id: motion_fx\n  motion:\n    fast: 120ms"
     },
     "2026.12.3": {
+     "example": "components/lvgl_fx/example.yaml",
      "ok": true,
      "stage": "compile",
      "error": ""
@@ -346,11 +368,13 @@
    "status": "builds",
    "results": {
     "2026.11.3": {
+     "example": "toggle-example.yaml",
      "ok": true,
      "stage": "compile",
      "error": ""
     },
     "2026.12.3": {
+     "example": "toggle-example.yaml",
      "ok": true,
      "stage": "compile",
      "error": ""
@@ -370,11 +394,13 @@
    "status": "broken",
    "results": {
     "2026.11.3": {
+     "example": "example.yaml",
      "ok": false,
      "stage": "compile",
      "error": "/home/runner/work/_temp/repo/.esphome/build/sd-card-arduino/src/esphome/components/sd_file_server/sd_file_server.cpp:18:51: error: 'get_use_address' is not a member of 'esphome::network'; did you mean 'get_use_address_to'?\n   18 |   ESP_LOGCONFIG(TAG, \"  Address: %s:%u\", network::get_use_address(), this->base_->get_port());\n      |                                                   ^~~~~~~~~~~~~~~\n/home/runner/work/_temp/repo/.esphome/build/sd-card-arduino/src/esphome/components/sd_file_server/sd_file_server.cpp: In member function 'virtual bool esphome::sd_file_server::SDFileServer::canHandle(esphome::web_server_idf::AsyncWebServerRequest*) const':\n/home/runner/work/_temp/repo/.esphome/build/sd-card-arduino/src/esphome/components/sd_file_server/sd_file_server.cpp:27:46: error: 'class esphome::web_server_idf::AsyncWebServerRequest' has no member named 'url'\n   27 |   ESP_LOGD(TAG, \"can handle %s %u\", request->url().c_str(),\n      |                                              ^~~\n/home/runner/work/_temp/repo/.esphome/build/sd-card-arduino/src/esphome/components/sd_file_server/sd_file_server.cpp:28:48: error: 'class esphome::web_server_idf::AsyncWebServerRequest' has no member named 'url'"
     },
     "2026.12.3": {
+     "example": "example.yaml",
      "ok": false,
      "stage": "compile",
      "error": "/home/runner/work/_temp/repo/.esphome/build/sd-card-arduino/src/esphome/components/sd_file_server/sd_file_server.cpp:18:51: error: 'get_use_address' is not a member of 'esphome::network'; did you mean 'get_use_address_to'?\n   18 |   ESP_LOGCONFIG(TAG, \"  Address: %s:%u\", network::get_use_address(), this->base_->get_port());\n      |                                                   ^~~~~~~~~~~~~~~\n/home/runner/work/_temp/repo/.esphome/build/sd-card-arduino/src/esphome/components/sd_file_server/sd_file_server.cpp: In member function 'virtual bool esphome::sd_file_server::SDFileServer::canHandle(esphome::web_server_idf::AsyncWebServerRequest*) const':\n/home/runner/work/_temp/repo/.esphome/build/sd-card-arduino/src/esphome/components/sd_file_server/sd_file_server.cpp:27:46: error: 'class esphome::web_server_idf::AsyncWebServerRequest' has no member named 'url'\n   27 |   ESP_LOGD(TAG, \"can handle %s %u\", request->url().c_str(),\n      |                                              ^~~\n/home/runner/work/_temp/repo/.esphome/build/sd-card-arduino/src/esphome/components/sd_file_server/sd_file_server.cpp:28:48: error: 'class esphome::web_server_idf::AsyncWebServerRequest' has no member named 'url'"
@@ -393,11 +419,13 @@
    "status": "builds",
    "results": {
     "2026.11.3": {
+     "example": "devices/oven/PTD700RSN4SS.yaml",
      "ok": true,
      "stage": "compile",
      "error": ""
     },
     "2026.12.3": {
+     "example": "devices/oven/PTD700RSN4SS.yaml",
      "ok": true,
      "stage": "compile",
      "error": ""
@@ -460,11 +488,13 @@
    "status": "broken",
    "results": {
     "2026.11.3": {
+     "example": "config_sample_forecast.yaml",
      "ok": false,
      "stage": "compile",
      "error": "TypeError: progmem_array() got an unexpected keyword argument 'align'"
     },
     "2026.12.3": {
+     "example": "config_sample_forecast.yaml",
      "ok": false,
      "stage": "compile",
      "error": "/home/runner/work/_temp/repo/.esphome/build/sample-forecast/src/esphome/components/tflite_micro_runtime/tflite_micro_runtime.h:341:3: error: 'RateLimiter' does not name a type\n  341 |   RateLimiter<60000> setup_failed_warning_;\n      |   ^~~~~~~~~~~\n/home/runner/work/_temp/repo/.esphome/build/sample-forecast/src/esphome/components/tflite_micro_runtime/tflite_micro_runtime.cpp: In member function 'bool esphome::tflite_micro_runtime::TFLiteMicroHelper::reserve_result_locked_()':\n/home/runner/work/_temp/repo/.esphome/build/sample-forecast/src/esphome/components/tflite_micro_runtime/tflite_micro_runtime.cpp:354:15: error: 'class esphome::tflite_micro_runtime::TFLiteMicroHelper' has no member named 'setup_failed_warning_'\n  354 |     if (this->setup_failed_warning_.allow(millis()))\n      |               ^~~~~~~~~~~~~~~~~~~~~\n"
@@ -483,11 +513,13 @@
    "status": "builds",
    "results": {
     "2026.11.3": {
+     "example": "build/hlink.yml",
      "ok": true,
      "stage": "compile",
      "error": ""
     },
     "2026.12.3": {
+     "example": "build/hlink.yml",
      "ok": true,
      "stage": "compile",
      "error": ""
@@ -506,11 +538,13 @@
    "status": "unclear",
    "results": {
     "2026.11.3": {
+     "example": "docs/full_example.yaml",
      "ok": false,
      "stage": "config",
      "error": "Failed config\n\napi: [source zz_probe.yaml:32]\n  encryption:\n\n    Invalid key format, please check it's using base64.\n    key: ***\n"
     },
     "2026.12.3": {
+     "example": "docs/full_example.yaml",
      "ok": false,
      "stage": "config",
      "error": "Failed config\n\napi: [source zz_probe.yaml:32]\n  encryption:\n\n    Invalid key format, please check it's using base64.\n    key: ***\n"
@@ -529,11 +563,13 @@
    "status": "builds",
    "results": {
     "2026.11.3": {
+     "example": "firmware/washer.yaml",
      "ok": true,
      "stage": "compile",
      "error": ""
     },
     "2026.12.3": {
+     "example": "firmware/washer.yaml",
      "ok": true,
      "stage": "compile",
      "error": ""
@@ -552,11 +588,13 @@
    "status": "unclear",
    "results": {
     "2026.11.3": {
+     "example": "device.yaml",
      "ok": false,
      "stage": "config",
      "error": "Failed config\n\nesphome: [source zz_probe.yaml:2]\n\n  'name' is a required option for [esphome].\n  platformio_options:\n    upload_speed: 921600\n"
     },
     "2026.12.3": {
+     "example": "device.yaml",
      "ok": false,
      "stage": "config",
      "error": "Failed config\n\nesphome: [source zz_probe.yaml:2]\n\n  'name' is a required option for [esphome].\n  platformio_options:\n    upload_speed: 921600\n"
@@ -575,11 +613,13 @@
    "status": "builds",
    "results": {
     "2026.11.3": {
+     "example": "tests/full.yaml",
      "ok": true,
      "stage": "compile",
      "error": ""
     },
     "2026.12.3": {
+     "example": "tests/full.yaml",
      "ok": true,
      "stage": "compile",
      "error": ""
@@ -601,11 +641,13 @@
    "status": "builds",
    "results": {
     "2026.11.3": {
+     "example": "tests/compile/esp8266.yaml",
      "ok": true,
      "stage": "compile",
      "error": ""
     },
     "2026.12.3": {
+     "example": "tests/compile/esp8266.yaml",
      "ok": true,
      "stage": "compile",
      "error": ""
@@ -624,11 +666,13 @@
    "status": "builds",
    "results": {
     "2026.11.3": {
+     "example": "its-g5-opentrafficmap.yaml",
      "ok": true,
      "stage": "compile",
      "error": ""
     },
     "2026.12.3": {
+     "example": "its-g5-opentrafficmap.yaml",
      "ok": true,
      "stage": "compile",
      "error": ""
@@ -644,17 +688,19 @@
     "vfd"
    ],
    "stars": 29,
-   "status": "unclear",
+   "status": "builds",
    "results": {
     "2026.11.3": {
-     "ok": false,
-     "stage": "config",
-     "error": "Failed config\n\nposix_tz: [source zz_probe.yaml:85]\n\n  Component not found: posix_tz.\n\nINFO ESPHome 2026.11.3\nINFO Reading configuration zz_probe.yaml..."
+     "example": "EHVClock.yaml",
+     "ok": true,
+     "stage": "compile",
+     "error": ""
     },
     "2026.12.3": {
-     "ok": false,
-     "stage": "config",
-     "error": "Failed config\n\nposix_tz: [source zz_probe.yaml:85]\n\n  Component not found: posix_tz.\n\nINFO ESPHome 2026.12.3\nINFO Reading configuration zz_probe.yaml..."
+     "example": "EHVClock.yaml",
+     "ok": true,
+     "stage": "compile",
+     "error": ""
     }
    }
   },
@@ -670,11 +716,13 @@
    "status": "builds",
    "results": {
     "2026.11.3": {
+     "example": "example.yaml",
      "ok": true,
      "stage": "compile",
      "error": ""
     },
     "2026.12.3": {
+     "example": "example.yaml",
      "ok": true,
      "stage": "compile",
      "error": ""
@@ -693,11 +741,13 @@
    "status": "builds",
    "results": {
     "2026.11.3": {
+     "example": "maxxfan-receiver-example.yaml",
      "ok": true,
      "stage": "compile",
      "error": ""
     },
     "2026.12.3": {
+     "example": "maxxfan-receiver-example.yaml",
      "ok": true,
      "stage": "compile",
      "error": ""
@@ -716,11 +766,13 @@
    "status": "needs-new",
    "results": {
     "2026.11.3": {
+     "example": "example/vitohome-dhw.yaml",
      "ok": false,
      "stage": "config",
      "error": "Failed config\n\nvitohome: [source zz_probe.yaml:24]\n\n  Component not found: vitohome.\n  id: vito\n  uart_id: uart_optolink\n  update_interval: 60s"
     },
     "2026.12.3": {
+     "example": "example/vitohome-dhw.yaml",
      "ok": true,
      "stage": "compile",
      "error": ""
@@ -739,11 +791,13 @@
    "status": "broke",
    "results": {
     "2026.11.3": {
+     "example": "espectre-c5-template.yaml",
      "ok": true,
      "stage": "compile",
      "error": ""
     },
     "2026.12.3": {
+     "example": "espectre-c5-template.yaml",
      "ok": false,
      "stage": "compile",
      "error": "/home/runner/work/_temp/repo/.esphome/build/espectre-node-c5/src/esphome/components/espectre/wifi_lifecycle.cpp:25:49: error: 'WIFI_BW_HT20' was not declared in this scope; did you mean 'WIFI_BW20'?\n   25 | constexpr wifi_bandwidth_t WIFI_BANDWIDTH_CSI = WIFI_BW_HT20;\n      |                                                 ^~~~~~~~~~~~\n      |                                                 WIFI_BW20\n/home/runner/work/_temp/repo/.esphome/build/espectre-node-c5/src/esphome/components/espectre/wifi_lifecycle.cpp: In function 'const char* esphome::espectre::{anonymous}::bandwidth_to_str_(wifi_bandwidth_t)':\n/home/runner/work/_temp/repo/.esphome/build/espectre-node-c5/src/esphome/components/espectre/wifi_lifecycle.cpp:29:10: error: 'WIFI_BW_HT20' was not declared in this scope; did you mean 'WIFI_BW20'?\n   29 |     case WIFI_BW_HT20:\n      |          ^~~~~~~~~~~~"
@@ -764,11 +818,13 @@
    "status": "builds",
    "results": {
     "2026.11.3": {
+     "example": "docs/device/zeiss-esp32-s3-eth-poe-02.yaml",
      "ok": true,
      "stage": "compile",
      "error": ""
     },
     "2026.12.3": {
+     "example": "docs/device/zeiss-esp32-s3-eth-poe-02.yaml",
      "ok": true,
      "stage": "compile",
      "error": ""
@@ -787,11 +843,13 @@
    "status": "builds",
    "results": {
     "2026.11.3": {
+     "example": "example.yaml",
      "ok": true,
      "stage": "compile",
      "error": ""
     },
     "2026.12.3": {
+     "example": "example.yaml",
      "ok": true,
      "stage": "compile",
      "error": ""
@@ -810,11 +868,13 @@
    "status": "builds",
    "results": {
     "2026.11.3": {
+     "example": "example.yaml",
      "ok": true,
      "stage": "compile",
      "error": ""
     },
     "2026.12.3": {
+     "example": "example.yaml",
      "ok": true,
      "stage": "compile",
      "error": ""
@@ -833,11 +893,13 @@
    "status": "unclear",
    "results": {
     "2026.11.3": {
+     "example": "example_component1.yaml",
      "ok": false,
      "stage": "config",
      "error": "Failed config\n\nota.unknown: [source zz_probe.yaml:9]\n\n  'ota' requires a 'platform' key but it was not specified.\n  password: YourPassword\n\nINFO ESPHome 2026.11.3"
     },
     "2026.12.3": {
+     "example": "example_component1.yaml",
      "ok": false,
      "stage": "config",
      "error": "Failed config\n\nota.unknown: [source zz_probe.yaml:9]\n\n  'ota' requires a 'platform' key but it was not specified.\n  password: YourPassword\n\nINFO ESPHome 2026.12.3"
@@ -856,11 +918,13 @@
    "status": "builds",
    "results": {
     "2026.11.3": {
+     "example": "example.yaml",
      "ok": true,
      "stage": "compile",
      "error": ""
     },
     "2026.12.3": {
+     "example": "example.yaml",
      "ok": true,
      "stage": "compile",
      "error": ""
@@ -879,11 +943,13 @@
    "status": "builds",
    "results": {
     "2026.11.3": {
+     "example": "test_compile.yaml",
      "ok": true,
      "stage": "compile",
      "error": ""
     },
     "2026.12.3": {
+     "example": "test_compile.yaml",
      "ok": true,
      "stage": "compile",
      "error": ""
@@ -902,11 +968,13 @@
    "status": "builds",
    "results": {
     "2026.11.3": {
+     "example": "examples/matrix-portal-s3.yaml",
      "ok": true,
      "stage": "compile",
      "error": ""
     },
     "2026.12.3": {
+     "example": "examples/matrix-portal-s3.yaml",
      "ok": true,
      "stage": "compile",
      "error": ""
@@ -926,11 +994,13 @@
    "status": "unclear",
    "results": {
     "2026.11.3": {
+     "example": "somfy_rts.yaml",
      "ok": false,
      "stage": "config",
      "error": "Failed config\n\npackages: [source zz_probe.yaml:5]\n\n  Error including file 'packages/common.yaml': Error reading file packages/common.yaml: [Errno 2] No such file or directory: 'packages/common.yaml'\n  In: packages->common in zz_probe.yaml 5:3.\n  common: IncludeFile(packages/common.yaml)\n"
     },
     "2026.12.3": {
+     "example": "somfy_rts.yaml",
      "ok": false,
      "stage": "config",
      "error": "Failed config\n\npackages: [source zz_probe.yaml:5]\n\n  Error including file 'packages/common.yaml': Error reading file packages/common.yaml: [Errno 2] No such file or directory: 'packages/common.yaml'\n  In: packages->common in zz_probe.yaml 5:3.\n  common: IncludeFile(packages/common.yaml)\n"
@@ -949,11 +1019,13 @@
    "status": "builds",
    "results": {
     "2026.11.3": {
+     "example": "vista-ecp-idf.yaml",
      "ok": true,
      "stage": "compile",
      "error": ""
     },
     "2026.12.3": {
+     "example": "vista-ecp-idf.yaml",
      "ok": true,
      "stage": "compile",
      "error": ""
@@ -972,11 +1044,13 @@
    "status": "builds",
    "results": {
     "2026.11.3": {
+     "example": "example.yaml",
      "ok": true,
      "stage": "compile",
      "error": ""
     },
     "2026.12.3": {
+     "example": "example.yaml",
      "ok": true,
      "stage": "compile",
      "error": ""
@@ -995,14 +1069,16 @@
    "status": "broken",
    "results": {
     "2026.11.3": {
+     "example": "example/lifegear-bath-heat.yaml",
      "ok": false,
      "stage": "compile",
-     "error": "/home/runner/work/_temp/repo/example/.esphome/build/lifegear-bath-heat/src/esphome/components/lifegear_bath_heat/lifegear_bath_heat.h:19:10: fatal error: driver/rmt_rx.h: No such file or directory\n   19 | #include <driver/rmt_rx.h>\n      |          ^~~~~~~~~~~~~~~~~\ncompilation terminated.\n\n[757/825] Building CXX object esp-idf/src/CMakeFiles/__idf_src.dir/esphome/components/internal_temperature/internal_temperature_common.cpp.obj\n[758/825] Building CXX object esp-idf/src/CMakeFiles/__idf_src.dir/esphome/components/esphome/ota/ota_esphome_udp.cpp.obj\n[759/825] Building CXX object esp-idf/src/CMakeFiles/__idf_src.dir/esphome/components/esphome/ota/ota_esphome.cpp.obj"
+     "error": "/home/runner/work/_temp/repo/example/.esphome/build/lifegear-bath-heat/src/esphome/components/lifegear_bath_heat/lifegear_bath_heat.h:19:10: fatal error: driver/rmt_rx.h: No such file or directory\n   19 | #include <driver/rmt_rx.h>\n      |          ^~~~~~~~~~~~~~~~~\ncompilation terminated.\n\n[756/825] Building CXX object esp-idf/src/CMakeFiles/__idf_src.dir/esphome/components/factory_reset/factory_reset_device.cpp.obj\n[757/825] Building CXX object esp-idf/src/CMakeFiles/__idf_src.dir/esphome/components/internal_temperature/internal_temperature_esp32.cpp.obj\n[758/825] Building CXX object esp-idf/src/CMakeFiles/__idf_src.dir/esphome/components/esphome/ota/ota_esphome.cpp.obj"
     },
     "2026.12.3": {
+     "example": "example/lifegear-bath-heat.yaml",
      "ok": false,
      "stage": "compile",
-     "error": "/home/runner/work/_temp/repo/example/.esphome/build/lifegear-bath-heat/src/esphome/components/lifegear_bath_heat/lifegear_bath_heat.h:19:10: fatal error: driver/rmt_rx.h: No such file or directory\n   19 | #include <driver/rmt_rx.h>\n      |          ^~~~~~~~~~~~~~~~~\ncompilation terminated.\n\n[832/901] Building CXX object esp-idf/src/CMakeFiles/__idf_src.dir/esphome/components/factory_reset/factory_reset_device.cpp.obj\n[833/901] Building CXX object esp-idf/src/CMakeFiles/__idf_src.dir/esphome/components/esphome/ota/ota_esphome_udp.cpp.obj\n[834/901] Building CXX object esp-idf/src/CMakeFiles/__idf_src.dir/esphome/components/esphome/ota/ota_esphome.cpp.obj"
+     "error": "/home/runner/work/_temp/repo/example/.esphome/build/lifegear-bath-heat/src/esphome/components/lifegear_bath_heat/lifegear_bath_heat.h:19:10: fatal error: driver/rmt_rx.h: No such file or directory\n   19 | #include <driver/rmt_rx.h>\n      |          ^~~~~~~~~~~~~~~~~\ncompilation terminated.\n\n[830/901] Building CXX object esp-idf/src/CMakeFiles/__idf_src.dir/esphome/components/factory_reset/factory_reset_device.cpp.obj\n[831/901] Building CXX object esp-idf/src/CMakeFiles/__idf_src.dir/esphome/components/internal_temperature/internal_temperature_common.cpp.obj\n[832/901] Building CXX object esp-idf/src/CMakeFiles/__idf_src.dir/esphome/components/internal_temperature/internal_temperature_esp32.cpp.obj"
     }
    }
   },
@@ -1018,11 +1094,13 @@
    "status": "builds",
    "results": {
     "2026.11.3": {
+     "example": "example.yaml",
      "ok": true,
      "stage": "compile",
      "error": ""
     },
     "2026.12.3": {
+     "example": "example.yaml",
      "ok": true,
      "stage": "compile",
      "error": ""
@@ -1041,11 +1119,13 @@
    "status": "builds",
    "results": {
     "2026.11.3": {
+     "example": "esphome-innova.yaml",
      "ok": true,
      "stage": "compile",
      "error": ""
     },
     "2026.12.3": {
+     "example": "esphome-innova.yaml",
      "ok": true,
      "stage": "compile",
      "error": ""
@@ -1064,11 +1144,13 @@
    "status": "builds",
    "results": {
     "2026.11.3": {
+     "example": "example/lightbar-esp32.yaml",
      "ok": true,
      "stage": "compile",
      "error": ""
     },
     "2026.12.3": {
+     "example": "example/lightbar-esp32.yaml",
      "ok": true,
      "stage": "compile",
      "error": ""
@@ -1089,11 +1171,13 @@
    "status": "builds",
    "results": {
     "2026.11.3": {
+     "example": "tests/configs/no_web.yaml",
      "ok": true,
      "stage": "compile",
      "error": ""
     },
     "2026.12.3": {
+     "example": "tests/configs/no_web.yaml",
      "ok": true,
      "stage": "compile",
      "error": ""
@@ -1112,11 +1196,13 @@
    "status": "unclear",
    "results": {
     "2026.11.3": {
+     "example": "old/ikea-circle-new.yaml",
      "ok": false,
      "stage": "config",
      "error": "Failed config\n\napi: [source zz_probe.yaml:25]\n\n  The 'password' option has been removed in ESPHome 2026.1.0.\n  Password authentication was deprecated in May 2022.\n  Please migrate to encryption for secure API communication:\n"
     },
     "2026.12.3": {
+     "example": "old/ikea-circle-new.yaml",
      "ok": false,
      "stage": "config",
      "error": "Failed config\n\napi: [source zz_probe.yaml:25]\n\n  The 'password' option has been removed in ESPHome 2026.1.0.\n  Password authentication was deprecated in May 2022.\n  Please migrate to encryption for secure API communication:\n"
@@ -1135,11 +1221,13 @@
    "status": "builds",
    "results": {
     "2026.11.3": {
+     "example": "multicar-test.yml",
      "ok": true,
      "stage": "compile",
      "error": ""
     },
     "2026.12.3": {
+     "example": "multicar-test.yml",
      "ok": true,
      "stage": "compile",
      "error": ""
@@ -1158,11 +1246,13 @@
    "status": "builds",
    "results": {
     "2026.11.3": {
+     "example": "ballu-oneair-asp-100.yaml",
      "ok": true,
      "stage": "compile",
      "error": ""
     },
     "2026.12.3": {
+     "example": "ballu-oneair-asp-100.yaml",
      "ok": true,
      "stage": "compile",
      "error": ""
@@ -1181,11 +1271,13 @@
    "status": "builds",
    "results": {
     "2026.11.3": {
+     "example": "dm_fan.yaml",
      "ok": true,
      "stage": "compile",
      "error": ""
     },
     "2026.12.3": {
+     "example": "dm_fan.yaml",
      "ok": true,
      "stage": "compile",
      "error": ""
@@ -1196,24 +1288,26 @@
    "id": "jenscski__esphome-components",
    "repo": "jenscski/esphome-components",
    "sha": "1216908e361b1921233fd0e3a90bb08674407868",
-   "example": "esphome-aw9523.yaml",
+   "example": "esphome-sh1107.yaml",
    "components": [
     "aw9523",
     "sh1107_base",
     "sh1107_i2c"
    ],
    "stars": 8,
-   "status": "unclear",
+   "status": "builds",
    "results": {
     "2026.11.3": {
-     "ok": false,
-     "stage": "config",
-     "error": "Failed config\n\nota.unknown: [source zz_probe.yaml:15]\n\n  'ota' requires a 'platform' key but it was not specified.\n  password: ''\n\nINFO ESPHome 2026.11.3"
+     "example": "esphome-sh1107.yaml",
+     "ok": true,
+     "stage": "compile",
+     "error": ""
     },
     "2026.12.3": {
-     "ok": false,
-     "stage": "config",
-     "error": "Failed config\n\nota.unknown: [source zz_probe.yaml:15]\n\n  'ota' requires a 'platform' key but it was not specified.\n  password: ''\n\nINFO ESPHome 2026.12.3"
+     "example": "esphome-sh1107.yaml",
+     "ok": true,
+     "stage": "compile",
+     "error": ""
     }
    }
   },
@@ -1229,11 +1323,13 @@
    "status": "builds",
    "results": {
     "2026.11.3": {
+     "example": "GoodHome.yaml",
      "ok": true,
      "stage": "compile",
      "error": ""
     },
     "2026.12.3": {
+     "example": "GoodHome.yaml",
      "ok": true,
      "stage": "compile",
      "error": ""
@@ -1252,11 +1348,13 @@
    "status": "builds",
    "results": {
     "2026.11.3": {
+     "example": "example.yaml",
      "ok": true,
      "stage": "compile",
      "error": ""
     },
     "2026.12.3": {
+     "example": "example.yaml",
      "ok": true,
      "stage": "compile",
      "error": ""
@@ -1281,11 +1379,13 @@
    "status": "unclear",
    "results": {
     "2026.11.3": {
+     "example": "tests/cfx_sync/follower-multilight.yaml",
      "ok": false,
      "stage": "config",
      "error": "Failed config\n\nespnow: None\n  {}\nchannel is required if wifi is not configured\n\n\nINFO ESPHome 2026.11.3"
     },
     "2026.12.3": {
+     "example": "tests/cfx_sync/follower-multilight.yaml",
      "ok": false,
      "stage": "config",
      "error": "Failed config\n\nespnow: None\n  {}\nchannel is required if wifi is not configured\n\n\nINFO ESPHome 2026.12.3"
@@ -1304,11 +1404,13 @@
    "status": "builds",
    "results": {
     "2026.11.3": {
+     "example": "examples/yamaha_rx_v_full.yaml",
      "ok": true,
      "stage": "compile",
      "error": ""
     },
     "2026.12.3": {
+     "example": "examples/yamaha_rx_v_full.yaml",
      "ok": true,
      "stage": "compile",
      "error": ""
@@ -1329,11 +1431,13 @@
    "status": "builds",
    "results": {
     "2026.11.3": {
+     "example": "example/ze730_co/ze730_co_example.yaml",
      "ok": true,
      "stage": "compile",
      "error": ""
     },
     "2026.12.3": {
+     "example": "example/ze730_co/ze730_co_example.yaml",
      "ok": true,
      "stage": "compile",
      "error": ""
@@ -1352,11 +1456,13 @@
    "status": "unclear",
    "results": {
     "2026.11.3": {
+     "example": "example.yaml",
      "ok": false,
      "stage": "config",
      "error": "Failed config\n\ndometic-cfx3-wifi: [source zz_probe.yaml:19]\n\n  Component not found: dometic-cfx3-wifi.\n  host: 10.1.0.55\n  cooler_power:\n    name: CFX Power"
     },
     "2026.12.3": {
+     "example": "example.yaml",
      "ok": false,
      "stage": "config",
      "error": "Failed config\n\ndometic-cfx3-wifi: [source zz_probe.yaml:19]\n\n  Component not found: dometic-cfx3-wifi.\n  host: 10.1.0.55\n  cooler_power:\n    name: CFX Power"
@@ -1367,22 +1473,24 @@
    "id": "andrastakacs__hunter-remote",
    "repo": "andrastakacs/hunter-remote",
    "sha": "7747cefb5a93cfda3d3d6dea0a6cca10955eef67",
-   "example": "example_d1mini_base.yaml",
+   "example": "example_d1mini_opensprinkler.yaml",
    "components": [
     "hunter_remote"
    ],
    "stars": 5,
-   "status": "unclear",
+   "status": "builds",
    "results": {
     "2026.11.3": {
-     "ok": false,
-     "stage": "prepare",
-     "error": "ScannerError('while scanning for the next token', None, \"found character '\\\\t' that cannot start any token\", <yaml.error.Mark object at 0x7f7039f5b6e0>)"
+     "example": "example_d1mini_opensprinkler.yaml",
+     "ok": true,
+     "stage": "compile",
+     "error": ""
     },
     "2026.12.3": {
-     "ok": false,
-     "stage": "prepare",
-     "error": "ScannerError('while scanning for the next token', None, \"found character '\\\\t' that cannot start any token\", <yaml.error.Mark object at 0x7f2364f5b7d0>)"
+     "example": "example_d1mini_opensprinkler.yaml",
+     "ok": true,
+     "stage": "compile",
+     "error": ""
     }
    }
   },
@@ -1398,11 +1506,13 @@
    "status": "builds",
    "results": {
     "2026.11.3": {
+     "example": "example.yaml",
      "ok": true,
      "stage": "compile",
      "error": ""
     },
     "2026.12.3": {
+     "example": "example.yaml",
      "ok": true,
      "stage": "compile",
      "error": ""
@@ -1421,14 +1531,16 @@
    "status": "unclear",
    "results": {
     "2026.11.3": {
+     "example": "example.yaml",
      "ok": false,
      "stage": "config",
-     "error": "Failed config\n\nsensor.qingping_cgg3: [source zz_probe.yaml:25]\n  platform: qingping_cgg3\n\n  MAC Address parts must be hexadecimal values from 00 to FF.\n  mac_address: 58:2D:34:XX:XX:XX\n  id: living_room_cgg3"
+     "error": "Failed config\n\nsensor.qingping_cgg3: [source zz_probe.yaml:29]\n  platform: qingping_cgg3\n\n  MAC Address parts must be hexadecimal values from 00 to FF.\n  mac_address: 58:2D:34:YY:YY:YY\n  id: bedroom_cgg3"
     },
     "2026.12.3": {
+     "example": "example.yaml",
      "ok": false,
      "stage": "config",
-     "error": "Failed config\n\nsensor.qingping_cgg3: [source zz_probe.yaml:25]\n  platform: qingping_cgg3\n\n  MAC Address parts must be hexadecimal values from 00 to FF.\n  mac_address: 58:2D:34:XX:XX:XX\n  id: living_room_cgg3"
+     "error": "Failed config\n\nsensor.qingping_cgg3: [source zz_probe.yaml:29]\n  platform: qingping_cgg3\n\n  MAC Address parts must be hexadecimal values from 00 to FF.\n  mac_address: 58:2D:34:YY:YY:YY\n  id: bedroom_cgg3"
     }
    }
   },
@@ -1442,17 +1554,19 @@
     "web_dashboard"
    ],
    "stars": 3,
-   "status": "unclear",
+   "status": "broken",
    "results": {
     "2026.11.3": {
+     "example": "example.yaml",
      "ok": false,
-     "stage": "config",
-     "error": "Failed config\n\nsensowash_serial: [source zz_probe.yaml:29]\n  - id: sensowash\n    ble_client_id: sensowash_ble\n\n    handshake_key must be exactly 4 bytes (8 hex characters).\n    handshake_key: !secret handshake_key"
+     "stage": "compile",
+     "error": "/home/runner/work/_temp/repo/.esphome/build/sensowash-bridge/src/esphome/components/sensowash_serial/sensowash_serial.h:20:10: fatal error: esphome/components/light/light_state.h: No such file or directory\n   20 | #include \"esphome/components/light/light_state.h\"\n      |          ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~\ncompilation terminated.\n\n[1202/1237] Building CXX object esp-idf/src/CMakeFiles/__idf_src.dir/esphome/components/select/select_traits.cpp.obj\n[1203/1237] Building CXX object esp-idf/src/CMakeFiles/__idf_src.dir/esphome/components/sensor/sensor.cpp.obj\n[1204/1237] Building CXX object esp-idf/src/CMakeFiles/__idf_src.dir/esphome/components/select/select_call.cpp.obj"
     },
     "2026.12.3": {
+     "example": "example.yaml",
      "ok": false,
-     "stage": "config",
-     "error": "Failed config\n\nsensowash_serial: [source zz_probe.yaml:29]\n  - id: sensowash\n    ble_client_id: sensowash_ble\n\n    handshake_key must be exactly 4 bytes (8 hex characters).\n    handshake_key: !secret handshake_key"
+     "stage": "compile",
+     "error": "/home/runner/work/_temp/repo/.esphome/build/sensowash-bridge/src/esphome/components/sensowash_serial/sensowash_serial.h:20:10: fatal error: esphome/components/light/light_state.h: No such file or directory\n   20 | #include \"esphome/components/light/light_state.h\"\n      |          ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~\ncompilation terminated.\n\n[1198/1235] Building CXX object esp-idf/src/CMakeFiles/__idf_src.dir/esphome/components/select/select_call.cpp.obj\n[1199/1235] Building CXX object esp-idf/src/CMakeFiles/__idf_src.dir/esphome/components/sha256/sha256.cpp.obj\n[1200/1235] Generating esp-idf/esp_system/ld/sections.ld"
     }
    }
   },
@@ -1468,11 +1582,13 @@
    "status": "builds",
    "results": {
     "2026.11.3": {
+     "example": "example.yaml",
      "ok": true,
      "stage": "compile",
      "error": ""
     },
     "2026.12.3": {
+     "example": "example.yaml",
      "ok": true,
      "stage": "compile",
      "error": ""
@@ -1491,11 +1607,13 @@
    "status": "unclear",
    "results": {
     "2026.11.3": {
+     "example": "demo.yaml",
      "ok": false,
      "stage": "config",
      "error": "Failed config\n\nesphome: [source zz_probe.yaml:2]\n\n  'W' is an invalid character for names. Valid characters are: abcdefghijklmnopqrstuvwxyz0123456789-_ (lowercase, no spaces).\n  name: WattCycle\n  friendly_name: WattCycle\n"
     },
     "2026.12.3": {
+     "example": "demo.yaml",
      "ok": false,
      "stage": "config",
      "error": "Failed config\n\nesphome: [source zz_probe.yaml:2]\n\n  'W' is an invalid character for names. Valid characters are: abcdefghijklmnopqrstuvwxyz0123456789-_ (lowercase, no spaces).\n  name: WattCycle\n  friendly_name: WattCycle\n"
@@ -1514,11 +1632,13 @@
    "status": "builds",
    "results": {
     "2026.11.3": {
+     "example": "example.yaml",
      "ok": true,
      "stage": "compile",
      "error": ""
     },
     "2026.12.3": {
+     "example": "example.yaml",
      "ok": true,
      "stage": "compile",
      "error": ""
@@ -1539,14 +1659,16 @@
    "status": "broke",
    "results": {
     "2026.11.3": {
+     "example": "example/speaker.yaml",
      "ok": true,
      "stage": "compile",
      "error": ""
     },
     "2026.12.3": {
+     "example": "example/speaker.yaml",
      "ok": false,
      "stage": "compile",
-     "error": "/home/runner/work/_temp/repo/example/.esphome/build/airplay-speaker/src/esphome/components/airplay_raop/raop.c:29:10: fatal error: mbedtls/rsa.h: No such file or directory\n   29 | #include <mbedtls/rsa.h>\n      |          ^~~~~~~~~~~~~~~\ncompilation terminated.\n\n[1157/1259] Building C object esp-idf/src/CMakeFiles/__idf_src.dir/esphome/components/airplay_raop/rtp.c.obj\nFAILED: [code=1] esp-idf/src/CMakeFiles/__idf_src.dir/esphome/components/airplay_raop/rtp.c.obj\n/home/runner/.cache/esphome/idf/tools/xtensa-esp-elf/esp-15.2.0_20251204/xtensa-esp-elf/bin/xtensa-esp32s3-elf-gcc @esp-idf/src/CMakeFiles/__idf_src.dir/esphome/components/airplay_raop/rtp.c.obj.rsp -MD -MT esp-idf/src/CMakeFiles/__idf_src.dir/esphome/components/airplay_raop/rtp.c.obj -MF esp-idf/src/CMakeFiles/__idf_src.dir/esphome/components/airplay_raop/rtp.c.obj.d -o esp-idf/src/CMakeFiles/__idf_src.dir/esphome/components/airplay_raop/rtp.c.obj -c /home/runner/work/_temp/repo/example/.esphome/build/airplay-speaker/src/esphome/components/airplay_raop/rtp.c"
+     "error": "/home/runner/work/_temp/repo/example/.esphome/build/airplay-speaker/src/esphome/components/airplay_raop/raop.c:29:10: fatal error: mbedtls/rsa.h: No such file or directory\n   29 | #include <mbedtls/rsa.h>\n      |          ^~~~~~~~~~~~~~~\ncompilation terminated.\n\n[1156/1259] Building CXX object esp-idf/sendspin__sendspin-cpp/CMakeFiles/__idf_sendspin__sendspin-cpp.dir/src/player_role.cpp.obj\n[1157/1259] Building CXX object esp-idf/sendspin__sendspin-cpp/CMakeFiles/__idf_sendspin__sendspin-cpp.dir/src/controller_role.cpp.obj\n[1158/1259] Building CXX object esp-idf/sendspin__sendspin-cpp/CMakeFiles/__idf_sendspin__sendspin-cpp.dir/src/client.cpp.obj"
     }
    }
   },
@@ -1562,11 +1684,13 @@
    "status": "builds",
    "results": {
     "2026.11.3": {
+     "example": "example/greenbox_esp32.yaml",
      "ok": true,
      "stage": "compile",
      "error": ""
     },
     "2026.12.3": {
+     "example": "example/greenbox_esp32.yaml",
      "ok": true,
      "stage": "compile",
      "error": ""
@@ -1586,11 +1710,13 @@
    "status": "builds",
    "results": {
     "2026.11.3": {
+     "example": "tests/gpio_pwm_binary_sensor.esp32.yaml",
      "ok": true,
      "stage": "compile",
      "error": ""
     },
     "2026.12.3": {
+     "example": "tests/gpio_pwm_binary_sensor.esp32.yaml",
      "ok": true,
      "stage": "compile",
      "error": ""
@@ -1609,11 +1735,13 @@
    "status": "builds",
    "results": {
     "2026.11.3": {
+     "example": "example.yaml",
      "ok": true,
      "stage": "compile",
      "error": ""
     },
     "2026.12.3": {
+     "example": "example.yaml",
      "ok": true,
      "stage": "compile",
      "error": ""
@@ -1632,14 +1760,16 @@
    "status": "unclear",
    "results": {
     "2026.11.3": {
+     "example": "examples/basic-dht22.yaml",
      "ok": false,
      "stage": "config",
-     "error": "Failed config\n\nhydronode: [source zz_probe.yaml:43]\n  - id: hydronode_cloud\n    http_request_id: hydronode_http\n    time_id: hydronode_time\n\n    sensor_id must be a canonical UUID."
+     "error": "Failed config\n\nhydronode: [source zz_probe.yaml:43]\n  - id: hydronode_cloud\n    http_request_id: hydronode_http\n    time_id: hydronode_time\n    sensor_id: !secret hydronode_sensor_id\n"
     },
     "2026.12.3": {
+     "example": "examples/basic-dht22.yaml",
      "ok": false,
      "stage": "config",
-     "error": "Failed config\n\nhydronode: [source zz_probe.yaml:43]\n  - id: hydronode_cloud\n    http_request_id: hydronode_http\n    time_id: hydronode_time\n\n    sensor_id must be a canonical UUID."
+     "error": "Failed config\n\nhydronode: [source zz_probe.yaml:43]\n  - id: hydronode_cloud\n    http_request_id: hydronode_http\n    time_id: hydronode_time\n    sensor_id: !secret hydronode_sensor_id\n"
     }
    }
   },
@@ -1655,11 +1785,13 @@
    "status": "unclear",
    "results": {
     "2026.11.3": {
+     "example": "examples/esp32.yaml",
      "ok": false,
      "stage": "config",
      "error": "Failed config\n\nbeszel: [source zz_probe.yaml:23]\n  hub: https://beszel.example.com\n  token: !secret beszel_token\n\n  key must begin with ssh-ed25519 and may have a trailing comment.\n  key: !secret beszel_hub_public_key"
     },
     "2026.12.3": {
+     "example": "examples/esp32.yaml",
      "ok": false,
      "stage": "config",
      "error": "Failed config\n\nbeszel: [source zz_probe.yaml:23]\n  hub: https://beszel.example.com\n  token: !secret beszel_token\n\n  key must begin with ssh-ed25519 and may have a trailing comment.\n  key: !secret beszel_hub_public_key"
@@ -1681,14 +1813,16 @@
    "status": "broke",
    "results": {
     "2026.11.3": {
+     "example": "examples/xiao-esp32c6.yaml",
      "ok": true,
      "stage": "compile",
      "error": ""
     },
     "2026.12.3": {
+     "example": "examples/xiao-esp32c6.yaml",
      "ok": false,
      "stage": "compile",
-     "error": "/home/runner/work/_temp/repo/examples/.esphome/build/xiao-c6-thread/src/esphome/components/setup_code/setup_code.cpp:4:10: fatal error: mbedtls/gcm.h: No such file or directory\n    4 | #include <mbedtls/gcm.h>\n      |          ^~~~~~~~~~~~~~~\ncompilation terminated.\n\n[1646/1682] Building CXX object esp-idf/src/CMakeFiles/__idf_src.dir/esphome/components/network/util.cpp.obj\n[1647/1682] Building CXX object esp-idf/src/CMakeFiles/__idf_src.dir/esphome/components/sensor/sensor.cpp.obj\n[1648/1682] Building CXX object esp-idf/src/CMakeFiles/__idf_src.dir/esphome/components/openthread/openthread_esp.cpp.obj"
+     "error": "/home/runner/work/_temp/repo/examples/.esphome/build/xiao-c6-thread/src/esphome/components/setup_code/setup_code.cpp:4:10: fatal error: mbedtls/gcm.h: No such file or directory\n    4 | #include <mbedtls/gcm.h>\n      |          ^~~~~~~~~~~~~~~\ncompilation terminated.\n\n[1646/1682] Building CXX object esp-idf/src/CMakeFiles/__idf_src.dir/esphome/components/noise/noise_handshake.cpp.obj\n[1647/1682] Generating esp-idf/esp_system/ld/sections.ld\nNOTE: /home/runner/.cache/esphome/idf/frameworks/6.1.1/components/bt/host/bluedroid/Kconfig.in:75: Choice symbol BT_ENC_KEY_SIZE_CTRL_STD (member of BT_ENC_KEY_SIZE_CTRL_ENABLED choice) is defined with a warning, which has no effect for choice symbols."
     }
    }
   },
@@ -1704,11 +1838,13 @@
    "status": "builds",
    "results": {
     "2026.11.3": {
+     "example": "sample-device.yaml",
      "ok": true,
      "stage": "compile",
      "error": ""
     },
     "2026.12.3": {
+     "example": "sample-device.yaml",
      "ok": true,
      "stage": "compile",
      "error": ""
@@ -1727,11 +1863,13 @@
    "status": "builds",
    "results": {
     "2026.11.3": {
+     "example": "ld2454-test.yaml",
      "ok": true,
      "stage": "compile",
      "error": ""
     },
     "2026.12.3": {
+     "example": "ld2454-test.yaml",
      "ok": true,
      "stage": "compile",
      "error": ""
@@ -1750,11 +1888,13 @@
    "status": "unclear",
    "results": {
     "2026.11.3": {
+     "example": "example.yaml",
      "ok": false,
      "stage": "config",
      "error": "ERROR Unexpected exception while reading configuration:\nTraceback (most recent call last):\n  File \"/opt/hostedtoolcache/Python/3.12.16/x64/bin/esphome\", line 6, in <module>\n    sys.exit(main())\n             ^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/esphome/__main__.py\", line 3112, in main\n    return run_esphome(sys.argv)\n           ^^^^^^^^^^^^^^^^^^^^^"
     },
     "2026.12.3": {
+     "example": "example.yaml",
      "ok": false,
      "stage": "config",
      "error": "ERROR Unexpected exception while reading configuration:\nTraceback (most recent call last):\n  File \"/opt/hostedtoolcache/Python/3.12.16/x64/bin/esphome\", line 6, in <module>\n    sys.exit(main())\n             ^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/esphome/__main__.py\", line 3223, in main\n    return run_esphome(sys.argv)\n           ^^^^^^^^^^^^^^^^^^^^^"
@@ -1770,17 +1910,19 @@
     "hayward_pump"
    ],
    "stars": 0,
-   "status": "unclear",
+   "status": "broke",
    "results": {
     "2026.11.3": {
-     "ok": false,
-     "stage": "config",
-     "error": "Failed config\n\nhayward_pump: [source zz_probe.yaml:47]\n  id: pump\n  ble_client_id: pump_ble\n  mac_address: AA:BB:CC:DD:EE:FF\n\n  aes_key must be the securityKey UUID (32 hex digits, hyphens optional)."
+     "example": "pool-pump-ble.example.yaml",
+     "ok": true,
+     "stage": "compile",
+     "error": ""
     },
     "2026.12.3": {
+     "example": "pool-pump-ble.example.yaml",
      "ok": false,
-     "stage": "config",
-     "error": "Failed config\n\nhayward_pump: [source zz_probe.yaml:47]\n  id: pump\n  ble_client_id: pump_ble\n  mac_address: AA:BB:CC:DD:EE:FF\n\n  aes_key must be the securityKey UUID (32 hex digits, hyphens optional)."
+     "stage": "compile",
+     "error": "/home/runner/work/_temp/repo/.esphome/build/pool-pump-ble/src/esphome/components/hayward_pump/hayward_protocol.cpp:5:10: fatal error: mbedtls/aes.h: No such file or directory\n    5 | #include \"mbedtls/aes.h\"\n      |          ^~~~~~~~~~~~~~~\ncompilation terminated.\n\n[1226/1281] Building CXX object esp-idf/src/CMakeFiles/__idf_src.dir/esphome/components/esphome/ota/ota_esphome_udp.cpp.obj\n[1227/1281] Building CXX object esp-idf/src/CMakeFiles/__idf_src.dir/esphome/components/ethernet_info/ethernet_info_text_sensor.cpp.obj\n[1228/1281] Building CXX object esp-idf/src/CMakeFiles/__idf_src.dir/esphome/components/ethernet/ethernet_component_esp32.cpp.obj"
     }
    }
   },
@@ -1798,11 +1940,13 @@
    "status": "broken",
    "results": {
     "2026.11.3": {
+     "example": "examples/basic.yaml",
      "ok": false,
      "stage": "compile",
      "error": "/home/runner/work/_temp/repo/examples/.esphome/build/history-demo/src/esphome/components/ha_api_core/action_client.cpp:70:37: error: no match for 'operator=' (operand types are 'esphome::ProgmemStringRef' and 'esphome::StringRef')\n   70 |   msg.service = StringRef(req.action);\n      |                                     ^\nIn file included from /home/runner/work/_temp/repo/examples/.esphome/build/history-demo/src/esphome/core/application.h:21,\n                 from /home/runner/work/_temp/repo/examples/.esphome/build/history-demo/src/esphome/core/pch_prefix.h:4,\n                 from /home/runner/work/_temp/repo/examples/.esphome/build/history-demo/build/esp-idf/src/CMakeFiles/__idf_src.dir/cmake_pch.hxx:5,\n                 from <command-line>:\n/home/runner/work/_temp/repo/examples/.esphome/build/history-demo/src/esphome/core/string_ref.h:236:7: note: candidate: 'constexpr esphome::ProgmemStringRef& esphome::ProgmemStringRef::operator=(const esphome::ProgmemStringRef&)'"
     },
     "2026.12.3": {
+     "example": "examples/basic.yaml",
      "ok": false,
      "stage": "compile",
      "error": "/home/runner/work/_temp/repo/examples/.esphome/build/history-demo/src/esphome/components/ha_api_core/action_client.cpp:70:37: error: no match for 'operator=' (operand types are 'esphome::ProgmemStringRef' and 'esphome::StringRef')\n   70 |   msg.service = StringRef(req.action);\n      |                                     ^\n/home/runner/work/_temp/repo/examples/.esphome/build/history-demo/src/esphome/components/ha_api_core/action_client.cpp:70:37: note: there are 2 candidates\nIn file included from /home/runner/work/_temp/repo/examples/.esphome/build/history-demo/src/esphome/core/application.h:21,\n                 from /home/runner/work/_temp/repo/examples/.esphome/build/history-demo/src/esphome/core/pch_prefix.h:4,\n                 from /home/runner/work/_temp/repo/examples/.esphome/build/history-demo/build/esp-idf/src/CMakeFiles/__idf_src.dir/cmake_pch.hxx:5,\n                 from <command-line>:"
@@ -1822,11 +1966,13 @@
    "status": "unclear",
    "results": {
     "2026.11.3": {
+     "example": "fuzzy.yaml",
      "ok": false,
      "stage": "compile",
      "error": "RuntimeError: Invalid PIO library benvoliobenji/eFLL-Reborn: missing library.json and library.properties in /home/runner/work/_temp/repo/.esphome/pio_components/idf/999e597c/22c50c30/benvoliobenji/eFLL-Reborn"
     },
     "2026.12.3": {
+     "example": "fuzzy.yaml",
      "ok": false,
      "stage": "compile",
      "error": "RuntimeError: Invalid PIO library benvoliobenji/eFLL-Reborn: missing library.json and library.properties in /home/runner/work/_temp/repo/.esphome/pio_components/idf/999e597c/22c50c30/benvoliobenji/eFLL-Reborn"
@@ -1851,11 +1997,13 @@
    "status": "needs-new",
    "results": {
     "2026.11.3": {
+     "example": "examples/aqara_fp2/aqara-fp2.yaml",
      "ok": false,
      "stage": "config",
      "error": "Failed config\n\nPlatform not found: 'sensor.aqara_fp2'\n\n\nINFO ESPHome 2026.11.3\nINFO Reading configuration zz_probe.yaml...\nERROR Unable to load component aqara_fp2.sensor:"
     },
     "2026.12.3": {
+     "example": "examples/aqara_fp2/aqara-fp2.yaml",
      "ok": true,
      "stage": "compile",
      "error": ""
@@ -1874,11 +2022,13 @@
    "status": "needs-new",
    "results": {
     "2026.11.3": {
+     "example": "examples/meter_ir_bridge.yaml",
      "ok": false,
      "stage": "config",
      "error": "ERROR Unexpected exception while reading configuration:\nTraceback (most recent call last):\n  File \"/opt/hostedtoolcache/Python/3.12.16/x64/bin/esphome\", line 6, in <module>\n    sys.exit(main())\n             ^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/esphome/__main__.py\", line 3112, in main\n    return run_esphome(sys.argv)\n           ^^^^^^^^^^^^^^^^^^^^^"
     },
     "2026.12.3": {
+     "example": "examples/meter_ir_bridge.yaml",
      "ok": true,
      "stage": "compile",
      "error": ""
@@ -1897,11 +2047,13 @@
    "status": "unclear",
    "results": {
     "2026.11.3": {
+     "example": "BellSense.yaml",
      "ok": false,
      "stage": "config",
      "error": "Failed config\n\napi: [source zz_probe.yaml:12]\n\n  The 'password' option has been removed in ESPHome 2026.1.0.\n  Password authentication was deprecated in May 2022.\n  Please migrate to encryption for secure API communication:\n"
     },
     "2026.12.3": {
+     "example": "BellSense.yaml",
      "ok": false,
      "stage": "config",
      "error": "Failed config\n\napi: [source zz_probe.yaml:12]\n\n  The 'password' option has been removed in ESPHome 2026.1.0.\n  Password authentication was deprecated in May 2022.\n  Please migrate to encryption for secure API communication:\n"
@@ -1920,11 +2072,13 @@
    "status": "builds",
    "results": {
     "2026.11.3": {
+     "example": "esphome-auroramonitor.yaml",
      "ok": true,
      "stage": "compile",
      "error": ""
     },
     "2026.12.3": {
+     "example": "esphome-auroramonitor.yaml",
      "ok": true,
      "stage": "compile",
      "error": ""

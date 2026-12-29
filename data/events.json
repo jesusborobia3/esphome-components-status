@@ -1,1 +1,57 @@
-[]
+[
+ {
+  "id": "trip5__EspHome-VFD-Clock",
+  "repo": "trip5/EspHome-VFD-Clock",
+  "from": "unclear",
+  "to": "builds",
+  "versions": [
+   "2026.11.3",
+   "2026.12.3"
+  ],
+  "date": "2026-12-29"
+ },
+ {
+  "id": "jenscski__esphome-components",
+  "repo": "jenscski/esphome-components",
+  "from": "unclear",
+  "to": "builds",
+  "versions": [
+   "2026.11.3",
+   "2026.12.3"
+  ],
+  "date": "2026-12-29"
+ },
+ {
+  "id": "andrastakacs__hunter-remote",
+  "repo": "andrastakacs/hunter-remote",
+  "from": "unclear",
+  "to": "builds",
+  "versions": [
+   "2026.11.3",
+   "2026.12.3"
+  ],
+  "date": "2026-12-29"
+ },
+ {
+  "id": "darrenweake__esphome-sensowash",
+  "repo": "darrenweake/esphome-sensowash",
+  "from": "unclear",
+  "to": "broken",
+  "versions": [
+   "2026.11.3",
+   "2026.12.3"
+  ],
+  "date": "2026-12-29"
+ },
+ {
+  "id": "edymax__hayward-omnix-esphome",
+  "repo": "edymax/hayward-omnix-esphome",
+  "from": "unclear",
+  "to": "broke",
+  "versions": [
+   "2026.11.3",
+   "2026.12.3"
+  ],
+  "date": "2026-12-29"
+ }
+]
