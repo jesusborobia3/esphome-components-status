@@ -1,8 +1,10 @@
 name: probe
 on:
   workflow_dispatch:
+  schedule:
+    - cron: "17 5 * * 1"
   push:
-    paths: [data/components.json, scripts/probe.py, .github/workflows/probe.yml]
+    paths: [data/components.json, scripts/probe.py, scripts/plan.py, scripts/report.py, scripts/site.py, .github/workflows/probe.yml]
 
 # Every job below builds third-party code, so none of them gets any permission or secret.
 permissions: {}
@@ -15,13 +17,15 @@ jobs:
   list:
     runs-on: ubuntu-24.04
     outputs:
-      ids: ${{ steps.ids.outputs.ids }}
+      ids: ${{ steps.plan.outputs.ids }}
+      versions: ${{ steps.plan.outputs.versions }}
+      shas: ${{ steps.plan.outputs.shas }}
     steps:
       - uses: actions/checkout@v4
         with:
           persist-credentials: false
-      - id: ids
-        run: echo "ids=$(jq -c '[.[].id]' data/components.json)" >> "$GITHUB_OUTPUT"
+      - id: plan
+        run: python3 scripts/plan.py
 
   compile:
     needs: list
@@ -31,7 +35,7 @@ jobs:
       fail-fast: false
       matrix:
         id: ${{ fromJSON(needs.list.outputs.ids) }}
-        esphome: ["2026.11.3", "2026.12.3"]
+        esphome: ${{ fromJSON(needs.list.outputs.versions) }}
     steps:
       - uses: actions/checkout@v4
         with:
@@ -43,11 +47,11 @@ jobs:
       - name: Fetch the component at the pinned commit
         env:
           ID: ${{ matrix.id }}
+          SHA: ${{ fromJSON(needs.list.outputs.shas)[matrix.id] }}
         run: |
           repo=$(jq -r --arg id "$ID" '.[] | select(.id==$id) | .repo' data/components.json)
-          sha=$(jq -r --arg id "$ID" '.[] | select(.id==$id) | .sha' data/components.json)
           git init -q "$RUNNER_TEMP/repo"
-          git -C "$RUNNER_TEMP/repo" fetch -q --depth 1 "https://github.com/$repo" "$sha"
+          git -C "$RUNNER_TEMP/repo" fetch -q --depth 1 "https://github.com/$repo" "$SHA"
           git -C "$RUNNER_TEMP/repo" checkout -q FETCH_HEAD
       - name: Compile
         env:
@@ -58,3 +62,42 @@ jobs:
           name: result-${{ matrix.id }}-${{ matrix.esphome }}
           path: ${{ runner.temp }}/result.json
           retention-days: 30
+
+  # Runs no third-party code: it only reads the validated result files.
+  publish:
+    needs: [list, compile]
+    if: ${{ !cancelled() && needs.list.result == 'success' }}
+    runs-on: ubuntu-24.04
+    permissions:
+      contents: write
+      actions: read
+    steps:
+      - uses: actions/checkout@v4
+      - name: Report and site
+        env:
+          GH_TOKEN: ${{ github.token }}
+          SHAS: ${{ needs.list.outputs.shas }}
+          OLD: ${{ fromJSON(needs.list.outputs.versions)[0] }}
+          NEW: ${{ fromJSON(needs.list.outputs.versions)[1] }}
+        run: |
+          python3 scripts/report.py "$GITHUB_RUN_ID" "$OLD" "$NEW"
+          python3 scripts/site.py
+      - name: Commit the data
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          cp data/results.json data/events.json "$RUNNER_TEMP/"
+          for i in 1 2 3; do
+            git add data/results.json data/events.json
+            git diff --cached --quiet && exit 0
+            git commit -qm "data: weekly probe results"
+            git push && exit 0
+            git fetch -q origin main
+            git reset -q --hard origin/main
+            cp "$RUNNER_TEMP/results.json" "$RUNNER_TEMP/events.json" data/
+          done
+          exit 1
+      - uses: actions/upload-artifact@v4
+        with:
+          name: site
+          path: site/

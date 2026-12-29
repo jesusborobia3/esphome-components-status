@@ -5,14 +5,16 @@ The result files come from jobs that ran third-party code, so every field is val
 import io
 import json
 import os
+import re
 import sys
+from datetime import datetime, timezone
 import urllib.request
 import zipfile
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 API = "https://api.github.com/repos/jesusborobia3/esphome-components-status"
-OLD, NEW = "2026.11.3", "2026.12.3"
+VERSION = re.compile(r"\d{4}\.\d{1,2}\.\d+")
 
 
 class NoAuthRedirect(urllib.request.HTTPRedirectHandler):
@@ -25,46 +27,87 @@ def fetch(url):
     return urllib.request.build_opener(NoAuthRedirect).open(req, timeout=60).read()
 
 
-def classify(old, new):
+def own_code(result, names):
+    """True when the compiler error points into one of the component's own source files."""
+    if result["stage"] != "compile":
+        return False
+    return any(re.search(rf"src/esphome/components/{re.escape(n)}/[\w./-]+:\d+(:\d+)?: (fatal )?error:",
+                         result["error"]) for n in names)
+
+
+def classify(old, new, names):
+    """Only blame a component when the evidence is in its own code, or the same input built before."""
     if old is None or new is None:
         return "missing"
     if old["ok"] and new["ok"]:
         return "builds"
-    if old["ok"]:
-        return "broke"
     if new["ok"]:
-        return "fixed"
-    return "unclear"
+        return "needs-new"
+    if old["ok"]:
+        real = new["stage"] in ("config", "compile") and new["error"] != "timeout"
+        return "broke" if real else "unclear"
+    return "broken" if own_code(new, names) else "unclear"
 
 
 def clean(raw):
     return {"ok": raw.get("ok") is True, "stage": str(raw.get("stage", ""))[:10], "error": str(raw.get("error", ""))[:1500]}
 
 
-def rows(components, results):
-    return [{**c, "status": classify(results.get((c["id"], OLD)), results.get((c["id"], NEW))),
-             "results": {v: results.get((c["id"], v)) for v in (OLD, NEW)}} for c in components]
+def rows(components, results, old, new, shas):
+    out = []
+    for c in components:
+        got = {v: results.get((c["id"], v)) for v in (old, new)}
+        out.append({**c, "sha": shas.get(c["id"], c["sha"]),
+                    "status": classify(got[old], got[new], c["components"]), "results": got})
+    return out
 
 
-def main(run_id):
-    components = json.loads((ROOT / "data/components.json").read_text())
+def events(before, after, versions, today):
+    """One event each time a component's status changes. The first run adds nothing."""
+    was = {r["id"]: r["status"] for r in before}
+    return [{"id": r["id"], "repo": r["repo"], "from": was[r["id"]], "to": r["status"],
+             "versions": versions, "date": today}
+            for r in after if r["id"] in was and was[r["id"]] != r["status"]
+            and "missing" not in (was[r["id"]], r["status"])]
+
+
+def read(name, default):
+    path = ROOT / "data" / name
+    return json.loads(path.read_text()) if path.exists() else default
+
+
+def main(run_id, old, new, shas):
+    if not (VERSION.fullmatch(old) and VERSION.fullmatch(new)):
+        raise SystemExit("bad version")
+    components = read("components.json", [])
+    known = {c["id"] for c in components}
     results, page = {}, 1
     while True:
         artifacts = json.loads(fetch(f"{API}/actions/runs/{run_id}/artifacts?per_page=100&page={page}"))["artifacts"]
         for artifact in artifacts:
-            version = artifact["name"].rsplit("-", 1)[-1]
-            component = artifact["name"][len("result-"):-len(version) - 1]
+            m = re.fullmatch(r"result-(.+)-(" + VERSION.pattern + ")", artifact["name"])
+            if not m or m[1] not in known or m[2] not in (old, new):
+                continue
             with zipfile.ZipFile(io.BytesIO(fetch(artifact["archive_download_url"]))) as archive:
-                results[component, version] = clean(json.loads(archive.read("result.json")[:20000]))
+                with archive.open("result.json") as f:
+                    results[m[1], m[2]] = clean(json.loads(f.read(20000)))
         if len(artifacts) < 100:
             break
         page += 1
-    out = rows(components, results)
-    (ROOT / "data/results.json").write_text(json.dumps(out, indent=1) + "\n")
+    if len(results) < 0.9 * 2 * len(components):
+        raise SystemExit(f"only {len(results)} results, not publishing")
+    out = rows(components, results, old, new, shas)
+    before = read("results.json", {"rows": []})
+    today = datetime.now(timezone.utc).strftime("%Y-%m-%d")
+    log = read("events.json", []) + events(before["rows"], out, [old, new], today)
+    data = {"date": today, "versions": [old, new], "run": run_id, "rows": out}
+    (ROOT / "data/results.json").write_text(json.dumps(data, indent=1) + "\n")
+    (ROOT / "data/events.json").write_text(json.dumps(log[-200:], indent=1) + "\n")
     for row in out:
-        new = row["results"][NEW] or {}
-        print(f"{row['status']:8} {row['repo']:55} {new.get('stage')}")
+        print(f"{row['status']:9} {row['repo']}")
 
 
 if __name__ == "__main__":
-    main(int(sys.argv[1]))
+    shas = json.loads(os.environ.get("SHAS") or "{}")
+    main(int(sys.argv[1]), sys.argv[2], sys.argv[3],
+         {k: v for k, v in shas.items() if re.fullmatch(r"[0-9a-f]{40}", str(v))})
