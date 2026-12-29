@@ -1,0 +1,80 @@
+"""Pick external component repos with a usable example YAML. Reads the GitHub API only."""
+import json
+import os
+import re
+import sys
+import urllib.request
+from pathlib import Path
+
+TOPICS = ["esphome-component", "esphome-external-component", "esphome-components"]
+SKIP = re.compile(r"(^|/)(\.github|\.vscode|secrets|tests?/fixtures)(/|\.|$)")
+
+
+def api(url):
+    req = urllib.request.Request(url, headers={"Accept": "application/vnd.github+json"})
+    token = os.environ.get("GH_TOKEN")
+    if token:
+        req.add_header("Authorization", "Bearer " + token)
+    with urllib.request.urlopen(req, timeout=30) as resp:
+        return json.load(resp)
+
+
+def raw(repo, sha, path):
+    url = f"https://raw.githubusercontent.com/{repo}/{sha}/{urllib.request.quote(path)}"
+    with urllib.request.urlopen(url, timeout=30) as resp:
+        return resp.read().decode("utf-8", "replace")
+
+
+def is_device_config(text):
+    """A complete device config: has a platform and uses external components."""
+    top = set(re.findall(r"^([a-z0-9_]+):", text, re.M))
+    platform = top & {"esp32", "esp8266", "rp2040", "bk72xx", "rtl87xx"}
+    return "esphome" in top and bool(platform) and "external_components" in top
+
+
+def rank_example(path):
+    """Shallow, example-named files first."""
+    name = path.rsplit("/", 1)[-1].lower()
+    return (path.count("/"), 0 if "example" in name else 1, "test" in path.lower(), len(path), path)
+
+
+def component_names(paths):
+    return sorted({p.split("/")[1] for p in paths if re.fullmatch(r"components/[^/]+/__init__\.py", p)})
+
+
+def main(limit):
+    seen = {}
+    for topic in TOPICS:
+        url = f"https://api.github.com/search/repositories?q=topic:{topic}+pushed:>2025-12-29&sort=stars&per_page=50"
+        for repo in api(url)["items"]:
+            if not (repo["fork"] or repo["archived"]):
+                seen[repo["full_name"]] = repo
+    picked, skipped = [], []
+    for repo in sorted(seen.values(), key=lambda r: (-r["stargazers_count"], r["full_name"])):
+        if len(picked) == limit:
+            break
+        name = repo["full_name"]
+        branch = urllib.request.quote(repo["default_branch"])
+        sha = api(f"https://api.github.com/repos/{name}/commits/{branch}")["sha"]
+        paths = [t["path"] for t in api(f"https://api.github.com/repos/{name}/git/trees/{sha}?recursive=1")["tree"]
+                 if t["type"] == "blob"]
+        components = component_names(paths)
+        if not components:
+            skipped.append([name, "no components/ directory"])
+            continue
+        yamls = sorted((p for p in paths if p.endswith((".yaml", ".yml")) and not SKIP.search(p)), key=rank_example)
+        example = next((p for p in yamls[:25] if is_device_config(raw(name, sha, p))), None)
+        if not example:
+            skipped.append([name, "no complete example"])
+            continue
+        picked.append({"id": name.replace("/", "__"), "repo": name, "sha": sha, "example": example,
+                       "components": components, "stars": repo["stargazers_count"]})
+        print(name, example, file=sys.stderr)
+    out = Path(__file__).resolve().parents[1] / "data"
+    out.mkdir(exist_ok=True)
+    (out / "components.json").write_text(json.dumps(picked, indent=1) + "\n")
+    (out / "skipped.json").write_text(json.dumps(skipped, indent=1) + "\n")
+
+
+if __name__ == "__main__":
+    main(int(sys.argv[1]) if len(sys.argv) > 1 else 30)

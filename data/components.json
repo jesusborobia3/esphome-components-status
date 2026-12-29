@@ -1,0 +1,442 @@
+[
+ {
+  "id": "syssi__esphome-jk-bms",
+  "repo": "syssi/esphome-jk-bms",
+  "sha": "aeb83c249c54bd10434fc01a78d9753d385c9d04",
+  "example": "esp32-example.yaml",
+  "components": [
+   "heltec_balancer_ble",
+   "jk_balancer",
+   "jk_balancer_modbus",
+   "jk_bms",
+   "jk_bms_ble",
+   "jk_bms_display",
+   "jk_modbus"
+  ],
+  "stars": 1084
+ },
+ {
+  "id": "hn__bsh-home-appliances",
+  "repo": "hn/bsh-home-appliances",
+  "sha": "b1d14d1f8cbf08adc46eabc919fef149c6ec2b50",
+  "example": "bsh-dbus-wm14s750.yaml",
+  "components": [
+   "bshdbus"
+  ],
+  "stars": 657
+ },
+ {
+  "id": "KinDR007__VictronMPPT-ESPHOME",
+  "repo": "KinDR007/VictronMPPT-ESPHOME",
+  "sha": "d1cd8ddd9cb9cd772c604e4a02002291959bf97c",
+  "example": "debug-esp32-example.yaml",
+  "components": [
+   "victron"
+  ],
+  "stars": 420
+ },
+ {
+  "id": "lubeda__EspHoMaTriXv2",
+  "repo": "lubeda/EspHoMaTriXv2",
+  "sha": "3f2ee06d32e0a1762268da0202fec9f86e49ee27",
+  "example": "install/ulanzi-easy.yaml",
+  "components": [
+   "ehmtxv2"
+  ],
+  "stars": 414
+ },
+ {
+  "id": "syssi__esphome-jbd-bms",
+  "repo": "syssi/esphome-jbd-bms",
+  "sha": "69ff6efa830e0ec1f9acbcb6c8d8e4f2ae31a704",
+  "example": "esp32-example.yaml",
+  "components": [
+   "jbd_bms",
+   "jbd_bms_ble",
+   "jbd_bms_up",
+   "jbd_bms_up_pack",
+   "liontron_ble_adv"
+  ],
+  "stars": 275
+ },
+ {
+  "id": "dhewg__esphome-miot",
+  "repo": "dhewg/esphome-miot",
+  "sha": "f9adeb95322981b789816cdf8366cef40f81ecbd",
+  "example": "config/dmaker.fan.1c.yaml",
+  "components": [
+   "miot"
+  ],
+  "stars": 254
+ },
+ {
+  "id": "dentra__esphome-components",
+  "repo": "dentra/esphome-components",
+  "sha": "48f7450db10d35384f1b8b55d6bc8183efee9667",
+  "example": "zmai90.yaml",
+  "components": [
+   "backup",
+   "cgp",
+   "coredump",
+   "crash_info",
+   "declaration",
+   "dtu",
+   "energy_monitoring",
+   "energy_statistics",
+   "energy_tariffs",
+   "esp32_usb_dis",
+   "etl",
+   "miot",
+   "miot_cgg1",
+   "miot_cgpr1",
+   "miot_client",
+   "miot_cwbs01",
+   "miot_explorer",
+   "miot_kettle",
+   "miot_lywsd03mmc",
+   "miot_mccgq02hl",
+   "miot_mhoc303",
+   "miot_mjyd02yla",
+   "miot_motion",
+   "miot_rtcgq02lm",
+   "miot_sjws01lm",
+   "miot_sjws02lm",
+   "miot_th",
+   "miot_thermogigro",
+   "miot_toothbrush",
+   "miot_xmmfo1jqd",
+   "miot_ylai003",
+   "miot_ylkg0xyl",
+   "miot_ylxx0xyl_pair",
+   "miot_ylyk01yl",
+   "nvs",
+   "onetime_init",
+   "otax",
+   "partitions",
+   "qingping",
+   "settings",
+   "setup",
+   "startup",
+   "vport",
+   "xiaomi_account",
+   "zmai90v1"
+  ],
+  "stars": 199
+ },
+ {
+  "id": "SmartHome-yourself__sonoff-tx-ultimate-for-esphome",
+  "repo": "SmartHome-yourself/sonoff-tx-ultimate-for-esphome",
+  "sha": "39e36ccc7c97c3d48da8a636d9dd6e92944f4925",
+  "example": "component_test.yaml",
+  "components": [
+   "tx_ultimate_touch"
+  ],
+  "stars": 162
+ },
+ {
+  "id": "syssi__esphome-pipsolar",
+  "repo": "syssi/esphome-pipsolar",
+  "sha": "0dc1acf8b120dcf085de3490886dd9ad6b10b4f2",
+  "example": "esp32-pi18-example.yaml",
+  "components": [
+   "pi18",
+   "pip2424mse1",
+   "pip8048"
+  ],
+  "stars": 162
+ },
+ {
+  "id": "sairon__esphome-nspanel-lovelace-ui",
+  "repo": "sairon/esphome-nspanel-lovelace-ui",
+  "sha": "30882ba986bc955a5526cb951ceebc010d6c333f",
+  "example": "examples/basic-config.yml",
+  "components": [
+   "nspanel_lovelace"
+  ],
+  "stars": 152
+ },
+ {
+  "id": "stas-sl__esphome-sound-level-meter",
+  "repo": "stas-sl/esphome-sound-level-meter",
+  "sha": "104ae09f4124ac4fcacb1cb2938b77cbd00679ea",
+  "example": "configs/minimal-example-config.yaml",
+  "components": [
+   "i2s",
+   "sound_level_meter"
+  ],
+  "stars": 133
+ },
+ {
+  "id": "syssi__esphome-seplos-bms",
+  "repo": "syssi/esphome-seplos-bms",
+  "sha": "51e0aeddabb0a5d64c7a71f6b934e3baf4550740",
+  "example": "esp32-example.yaml",
+  "components": [
+   "seplos_bms",
+   "seplos_bms_ble",
+   "seplos_bms_v3_ble",
+   "seplos_bms_v3_ble_pack",
+   "seplos_modbus"
+  ],
+  "stars": 125
+ },
+ {
+  "id": "eigger__espcomponents",
+  "repo": "eigger/espcomponents",
+  "sha": "7d5c70990988d6a806c1b96fd947852c173def1b",
+  "example": "components/lvgl_fx/example.yaml",
+  "components": [
+   "a2dp_speaker",
+   "axp192",
+   "bbq10_keyboard",
+   "ble_elm327",
+   "bmi270",
+   "bmm150",
+   "divoom",
+   "gps_compass",
+   "ip5306",
+   "jaalee_jht",
+   "lilygo_t_keyboard",
+   "lvgl_fx",
+   "m5unit_scales",
+   "pitch_detector",
+   "sip_client",
+   "tab5_c6_uart",
+   "tca8418_keyboard",
+   "tcp_server",
+   "uartex",
+   "ui_sound",
+   "ws_bridge"
+  ],
+  "stars": 118
+ },
+ {
+  "id": "syssi__esphome-atorch-dl24",
+  "repo": "syssi/esphome-atorch-dl24",
+  "sha": "945acaf6cc33603b3d6ff14a2ea5f4050cb0ca35",
+  "example": "esp32-ac-meter-example.yaml",
+  "components": [
+   "atorch_dl24"
+  ],
+  "stars": 113
+ },
+ {
+  "id": "syssi__esphome-soyosource-gtn-virtual-meter",
+  "repo": "syssi/esphome-soyosource-gtn-virtual-meter",
+  "sha": "1d541a8b6c22214892c4be6c7d59d1c70987f065",
+  "example": "esp32-example.yaml",
+  "components": [
+   "soyosource_display",
+   "soyosource_inverter",
+   "soyosource_inverter_emulator",
+   "soyosource_modbus",
+   "soyosource_virtual_meter"
+  ],
+  "stars": 102
+ },
+ {
+  "id": "muxa__esphome-state-machine",
+  "repo": "muxa/esphome-state-machine",
+  "sha": "95cbf160259fcf040881b07810ad7f7aa2b24f4d",
+  "example": "toggle-example.yaml",
+  "components": [
+   "state_machine"
+  ],
+  "stars": 101
+ },
+ {
+  "id": "n-serrette__esphome_sd_card",
+  "repo": "n-serrette/esphome_sd_card",
+  "sha": "889073e052275aeb9e826b697efe3bbbe09f935d",
+  "example": "example.yaml",
+  "components": [
+   "sd_file_server",
+   "sd_mmc_card"
+  ],
+  "stars": 86
+ },
+ {
+  "id": "syssi__esphome-ant-bms",
+  "repo": "syssi/esphome-ant-bms",
+  "sha": "f524d91756c7f981d133f6f83763c2fb7f367c2f",
+  "example": "esp32-example.yaml",
+  "components": [
+   "ant_bms",
+   "ant_bms_ble",
+   "ant_bms_old",
+   "ant_bms_old_ble"
+  ],
+  "stars": 86
+ },
+ {
+  "id": "syssi__esphome-apc-ups",
+  "repo": "syssi/esphome-apc-ups",
+  "sha": "f43c0845d01761d2762408328896afa40eeafe66",
+  "example": "esp32-example.yaml",
+  "components": [
+   "apc_ups"
+  ],
+  "stars": 83
+ },
+ {
+  "id": "mguaylam__esphome-gea",
+  "repo": "mguaylam/esphome-gea",
+  "sha": "95cf5a6fa4b006b25533a4ce7a95cad749a740d4",
+  "example": "devices/oven/PTD700RSN4SS.yaml",
+  "components": [
+   "gea"
+  ],
+  "stars": 77
+ },
+ {
+  "id": "nliaudat__esphome_ai_component",
+  "repo": "nliaudat/esphome_ai_component",
+  "sha": "76ae260e616f543d7dfd3740f6fec9b8c24a3da2",
+  "example": "config_sample_forecast.yaml",
+  "components": [
+   "analog_gauge_reader",
+   "analog_gauge_reader_legacy",
+   "analog_gauge_reader_runner",
+   "camera",
+   "camera_decoder",
+   "camera_encoder",
+   "camera_image",
+   "const",
+   "data_collector",
+   "esp32_camera_utils",
+   "espdl_image",
+   "espdl_runtime",
+   "flash_light_controller",
+   "gauge_needle_detector",
+   "image_fill",
+   "legacy_meter_reader_tflite",
+   "meter_reader_tflite",
+   "seven_segment_ocr",
+   "ssocr_reader",
+   "ssocr_reader_legacy",
+   "ssocr_reader_runner",
+   "tflite_audio",
+   "tflite_audio_engine",
+   "tflite_audio_window",
+   "tflite_camera",
+   "tflite_ctc",
+   "tflite_detection",
+   "tflite_forecast",
+   "tflite_image",
+   "tflite_invoke_lock",
+   "tflite_memory_handler",
+   "tflite_micro_runtime",
+   "tflite_model_debug",
+   "tflite_model_io",
+   "tflite_model_loader",
+   "tflite_model_source",
+   "tflite_op_processor",
+   "tflite_output_processor",
+   "tflite_pose",
+   "tflite_segmentation",
+   "tflite_tabular",
+   "tflite_text",
+   "tflite_wake_word",
+   "tflite_waveform",
+   "value_validator"
+  ],
+  "stars": 77
+ },
+ {
+  "id": "lumixen__esphome-hlink-ac",
+  "repo": "lumixen/esphome-hlink-ac",
+  "sha": "f4862b8c13ae30d8fc97d99d902a6cf080fc7513",
+  "example": "build/hlink.yml",
+  "components": [
+   "hlink_ac"
+  ],
+  "stars": 70
+ },
+ {
+  "id": "markusg1234__ESPHome-espidf_ble_keyboard",
+  "repo": "markusg1234/ESPHome-espidf_ble_keyboard",
+  "sha": "45e71579301bb8d90d78ff565f466c38065d02cf",
+  "example": "docs/full_example.yaml",
+  "components": [
+   "espidf_ble_keyboard"
+  ],
+  "stars": 68
+ },
+ {
+  "id": "kralonur__samsung-washer-monitor-esphome",
+  "repo": "kralonur/samsung-washer-monitor-esphome",
+  "sha": "b94af45e2e81777cf4cd7cfb313acc7bb4af063a",
+  "example": "firmware/washer.yaml",
+  "components": [
+   "samsung_washer"
+  ],
+  "stars": 57
+ },
+ {
+  "id": "syssi__esphome-daly-bms",
+  "repo": "syssi/esphome-daly-bms",
+  "sha": "f4f18489967b2393700e18f70bcc340a71bec761",
+  "example": "esp32-ble-example.yaml",
+  "components": [
+   "daly_bms_ble"
+  ],
+  "stars": 52
+ },
+ {
+  "id": "syssi__esphome-solax-x1-mini",
+  "repo": "syssi/esphome-solax-x1-mini",
+  "sha": "9313bff2a72f67554c7e3be6963ef23abf1bad3c",
+  "example": "esp32-example.yaml",
+  "components": [
+   "solax_meter_gateway",
+   "solax_meter_modbus",
+   "solax_modbus",
+   "solax_x1_mini"
+  ],
+  "stars": 42
+ },
+ {
+  "id": "syssi__esphome-dps",
+  "repo": "syssi/esphome-dps",
+  "sha": "e4697e733cfc9f910eb01b1c0fcac88c43283a1c",
+  "example": "esp32-example.yaml",
+  "components": [
+   "dps",
+   "lazy_limiter"
+  ],
+  "stars": 37
+ },
+ {
+  "id": "gizmo-boss__esphome-lvgl-dashboard",
+  "repo": "gizmo-boss/esphome-lvgl-dashboard",
+  "sha": "62d945157c95f076dddeff180b28cae8d11d56aa",
+  "example": "device.yaml",
+  "components": [
+   "axs15231_frame"
+  ],
+  "stars": 35
+ },
+ {
+  "id": "akrabi__hisense_ac_esphome",
+  "repo": "akrabi/hisense_ac_esphome",
+  "sha": "96366c8ddc45c4f62ccf127dcaf94cbdf9420bd8",
+  "example": "tests/full.yaml",
+  "components": [
+   "hisense_ac"
+  ],
+  "stars": 34
+ },
+ {
+  "id": "nebulous__esphome-uart-link",
+  "repo": "nebulous/esphome-uart-link",
+  "sha": "9c45e71b2f80982463045a089f944617f835a49b",
+  "example": "tests/compile/esp8266.yaml",
+  "components": [
+   "uart_bridge",
+   "uart_common",
+   "uart_tcp_client",
+   "uart_tcp_server"
+  ],
+  "stars": 31
+ }
+]

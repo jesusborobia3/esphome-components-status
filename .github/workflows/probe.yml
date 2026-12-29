@@ -1,0 +1,60 @@
+name: probe
+on:
+  workflow_dispatch:
+  push:
+    paths: [data/components.json, scripts/probe.py, .github/workflows/probe.yml]
+
+# Every job below builds third-party code, so none of them gets any permission or secret.
+permissions: {}
+
+concurrency:
+  group: probe
+  cancel-in-progress: true
+
+jobs:
+  list:
+    runs-on: ubuntu-24.04
+    outputs:
+      ids: ${{ steps.ids.outputs.ids }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - id: ids
+        run: echo "ids=$(jq -c '[.[].id]' data/components.json)" >> "$GITHUB_OUTPUT"
+
+  compile:
+    needs: list
+    runs-on: ubuntu-24.04
+    timeout-minutes: 40
+    strategy:
+      fail-fast: false
+      matrix:
+        id: ${{ fromJSON(needs.list.outputs.ids) }}
+        esphome: ["2026.11.3", "2026.12.3"]
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install "esphome==${{ matrix.esphome }}" pyyaml
+      - name: Fetch the component at the pinned commit
+        env:
+          ID: ${{ matrix.id }}
+        run: |
+          repo=$(jq -r --arg id "$ID" '.[] | select(.id==$id) | .repo' data/components.json)
+          sha=$(jq -r --arg id "$ID" '.[] | select(.id==$id) | .sha' data/components.json)
+          git init -q "$RUNNER_TEMP/repo"
+          git -C "$RUNNER_TEMP/repo" fetch -q --depth 1 "https://github.com/$repo" "$sha"
+          git -C "$RUNNER_TEMP/repo" checkout -q FETCH_HEAD
+      - name: Compile
+        env:
+          ID: ${{ matrix.id }}
+        run: python scripts/probe.py "$ID" "$RUNNER_TEMP/repo" "$RUNNER_TEMP/result.json"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: result-${{ matrix.id }}-${{ matrix.esphome }}
+          path: ${{ runner.temp }}/result.json
+          retention-days: 30

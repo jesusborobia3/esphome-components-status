@@ -1,0 +1,74 @@
+[
+ [
+  "esphome-econet/esphome-econet",
+  "no complete example"
+ ],
+ [
+  "myhomeiot/esphome-components",
+  "no complete example"
+ ],
+ [
+  "oxan/esphome-stream-server",
+  "no complete example"
+ ],
+ [
+  "tuct/levoit",
+  "no complete example"
+ ],
+ [
+  "laberning/home_io_control",
+  "no complete example"
+ ],
+ [
+  "igiannakas/mmWave-Presense-Sensor-D1-Mini-DFRobot-",
+  "no components/ directory"
+ ],
+ [
+  "uriyacovy/ESPHome_nuki_lock",
+  "no complete example"
+ ],
+ [
+  "syssi/esphome-pace-bms",
+  "no components/ directory"
+ ],
+ [
+  "genestealer/everblu-meters-esp8266-improved",
+  "no components/ directory"
+ ],
+ [
+  "hberntsen/mhi-ac-ctrl-esp32",
+  "no components/ directory"
+ ],
+ [
+  "mill1000/esphome-winix-c545",
+  "no complete example"
+ ],
+ [
+  "slimcdk/esphome-custom-components",
+  "no components/ directory"
+ ],
+ [
+  "happydasch/nspanel_haui",
+  "no components/ directory"
+ ],
+ [
+  "juanboro/esphome-rtl_433-decoder",
+  "no complete example"
+ ],
+ [
+  "mampfes/esphome_obis_d0",
+  "no complete example"
+ ],
+ [
+  "jjohnsen/esphome-altherma",
+  "no complete example"
+ ],
+ [
+  "ngxson/esphome-component-xteink",
+  "no complete example"
+ ],
+ [
+  "dentra/esphome-ewh",
+  "no complete example"
+ ]
+]
