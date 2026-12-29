@@ -50,15 +50,37 @@ def classify(old, new, names):
 
 
 def clean(raw):
-    return {"ok": raw.get("ok") is True, "stage": str(raw.get("stage", ""))[:10], "error": str(raw.get("error", ""))[:1500]}
+    tries = raw.get("tries") if isinstance(raw.get("tries"), list) else []
+    return [{"example": str(t.get("example", ""))[:200], "ok": t.get("ok") is True,
+             "stage": str(t.get("stage", ""))[:10], "error": str(t.get("error", ""))[:1500]}
+            for t in tries[:3] if isinstance(t, dict)]
+
+
+def pair(old, new, examples):
+    """The two results to compare, always built from the same example.
+
+    Prefer the first example the previous release built, then the first one the current release built
+    (it needs the current one), then the first one that reached the furthest.
+    """
+    before = {t["example"]: t for t in old or []}
+    after = {t["example"]: t for t in new or []}
+    common = [e for e in examples if e in before and e in after]
+    for wanted in (lambda e: before[e]["ok"], lambda e: after[e]["ok"],
+                   lambda e: "compile" in (before[e]["stage"], after[e]["stage"]), lambda e: True):
+        for example in common:
+            if wanted(example):
+                return example, before[example], after[example]
+    return None, None, None
 
 
 def rows(components, results, old, new, shas):
     out = []
     for c in components:
-        got = {v: results.get((c["id"], v)) for v in (old, new)}
-        out.append({**c, "sha": shas.get(c["id"], c["sha"]),
-                    "status": classify(got[old], got[new], c["components"]), "results": got})
+        examples = c.get("examples") or [c["example"]]
+        example, first, second = pair(results.get((c["id"], old)), results.get((c["id"], new)), examples)
+        row = {k: v for k, v in c.items() if k != "examples"}
+        out.append({**row, "example": example or c["example"], "sha": shas.get(c["id"], c["sha"]),
+                    "status": classify(first, second, c["components"]), "results": {old: first, new: second}})
     return out
 
 

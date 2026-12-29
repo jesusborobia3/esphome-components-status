@@ -41,6 +41,22 @@ class Classify(unittest.TestCase):
         self.assertEqual(report.events(a, b, ["1", "2"], "2026-12-29")[0]["to"], "broke")
 
 
+class Pair(unittest.TestCase):
+    def test_same_example_on_both_sides(self):
+        t = lambda name, r: {"example": name, **r}
+        both = ["a", "b"]
+        # The first example is bad on both releases, the second one works.
+        got = report.pair([t("a", EXAMPLE), t("b", OK)], [t("a", EXAMPLE), t("b", OK)], both)
+        self.assertEqual(got[0], "b")
+        # The new release rejects the first example and moves on: still compare the one that used to build.
+        got = report.pair([t("a", OK)], [t("a", EXAMPLE), t("b", OK)], both)
+        self.assertEqual(report.classify(got[1], got[2], []), "broke")
+        # Only the new release accepts the first example, the old one built the second.
+        got = report.pair([t("a", EXAMPLE), t("b", OK)], [t("a", OK)], both)
+        self.assertEqual(report.classify(got[1], got[2], []), "needs-new")
+        self.assertEqual(report.pair(None, [t("a", OK)], both), (None, None, None))
+
+
 class Plan(unittest.TestCase):
     def test_latest_two_stable_months(self):
         f = [{"yanked": False}]

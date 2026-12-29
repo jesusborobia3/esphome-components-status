@@ -7,6 +7,7 @@ import urllib.request
 from pathlib import Path
 
 TOPICS = ["esphome-component", "esphome-external-component", "esphome-components"]
+EXAMPLES = 3  # complete configs kept per repo, tried in order
 PER_OWNER = 2  # so one prolific author does not decide the figures
 SKIP = re.compile(r"(^|/)(\.github|\.vscode|secrets|tests?/fixtures)(/|\.|$)")
 
@@ -39,6 +40,34 @@ def rank_example(path):
     return (path.count("/"), 0 if "example" in name else 1, "test" in path.lower(), len(path), path)
 
 
+def candidates(repo, sha, paths):
+    """Up to EXAMPLES complete device configs, best first."""
+    yamls = sorted((p for p in paths if p.endswith((".yaml", ".yml")) and not SKIP.search(p)), key=rank_example)
+    found = []
+    for path in yamls[:25]:
+        if is_device_config(raw(repo, sha, path)):
+            found.append(path)
+            if len(found) == EXAMPLES:
+                break
+    return found
+
+
+def tree(repo, sha):
+    entries = api(f"https://api.github.com/repos/{repo}/git/trees/{sha}?recursive=1")["tree"]
+    return [t["path"] for t in entries if t["type"] == "blob"]
+
+
+def backfill():
+    """Add the extra examples to the existing sample without changing which repos are in it."""
+    path = Path(__file__).resolve().parents[1] / "data/components.json"
+    components = json.loads(path.read_text())
+    for c in components:
+        found = candidates(c["repo"], c["sha"], tree(c["repo"], c["sha"]))
+        c["examples"] = [c["example"]] + [p for p in found if p != c["example"]][:EXAMPLES - 1]
+        print(c["repo"], len(c["examples"]), file=sys.stderr)
+    path.write_text(json.dumps(components, indent=1) + "\n")
+
+
 def component_names(paths):
     return sorted({p.split("/")[1] for p in paths if re.fullmatch(r"components/[^/]+/__init__\.py", p)})
 
@@ -60,18 +89,16 @@ def main(limit):
             continue
         branch = urllib.request.quote(repo["default_branch"])
         sha = api(f"https://api.github.com/repos/{name}/commits/{branch}")["sha"]
-        paths = [t["path"] for t in api(f"https://api.github.com/repos/{name}/git/trees/{sha}?recursive=1")["tree"]
-                 if t["type"] == "blob"]
+        paths = tree(name, sha)
         components = component_names(paths)
         if not components:
             skipped.append([name, "no components/ directory"])
             continue
-        yamls = sorted((p for p in paths if p.endswith((".yaml", ".yml")) and not SKIP.search(p)), key=rank_example)
-        example = next((p for p in yamls[:25] if is_device_config(raw(name, sha, p))), None)
-        if not example:
+        examples = candidates(name, sha, paths)
+        if not examples:
             skipped.append([name, "no complete example"])
             continue
-        picked.append({"id": name.replace("/", "__"), "repo": name, "sha": sha, "example": example,
+        picked.append({"id": name.replace("/", "__"), "repo": name, "sha": sha, "example": examples[0], "examples": examples,
                        "components": components, "stars": repo["stargazers_count"]})
         print(name, example, file=sys.stderr)
     out = Path(__file__).resolve().parents[1] / "data"
@@ -81,4 +108,7 @@ def main(limit):
 
 
 if __name__ == "__main__":
-    main(int(sys.argv[1]) if len(sys.argv) > 1 else 30)
+    if sys.argv[1:] == ["backfill"]:
+        backfill()
+    else:
+        main(int(sys.argv[1]) if len(sys.argv) > 1 else 30)

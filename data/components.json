@@ -13,7 +13,12 @@
    "jk_bms_display",
    "jk_modbus"
   ],
-  "stars": 1084
+  "stars": 1084,
+  "examples": [
+   "esp32-example.yaml",
+   "esp8266-example.yaml",
+   "esp32-ble-example.yaml"
+  ]
  },
  {
   "id": "hn__bsh-home-appliances",
@@ -23,7 +28,12 @@
   "components": [
    "bshdbus"
   ],
-  "stars": 657
+  "stars": 657,
+  "examples": [
+   "bsh-dbus-wm14s750.yaml",
+   "contrib/bsh-dbus-b15p42n3.yaml",
+   "contrib/bsh-dbus-c47c22n3.yaml"
+  ]
  },
  {
   "id": "KinDR007__VictronMPPT-ESPHOME",
@@ -33,7 +43,12 @@
   "components": [
    "victron"
   ],
-  "stars": 420
+  "stars": 420,
+  "examples": [
+   "debug-esp32-example.yaml",
+   "debug-esp8266-example.yaml",
+   "orion-xs-esp32-example.yaml"
+  ]
  },
  {
   "id": "lubeda__EspHoMaTriXv2",
@@ -43,7 +58,12 @@
   "components": [
    "ehmtxv2"
   ],
-  "stars": 414
+  "stars": 414,
+  "examples": [
+   "install/ulanzi-easy.yaml",
+   "tests/esp32-idf.yaml",
+   "tests/esp32-arduino.yaml"
+  ]
  },
  {
   "id": "syssi__esphome-jbd-bms",
@@ -57,7 +77,12 @@
    "jbd_bms_up_pack",
    "liontron_ble_adv"
   ],
-  "stars": 275
+  "stars": 275,
+  "examples": [
+   "esp32-example.yaml",
+   "esp8266-example.yaml",
+   "esp32-up-example.yaml"
+  ]
  },
  {
   "id": "dhewg__esphome-miot",
@@ -67,7 +92,12 @@
   "components": [
    "miot"
   ],
-  "stars": 254
+  "stars": 254,
+  "examples": [
+   "config/dmaker.fan.1c.yaml",
+   "config/dmaker.fan.p18.yaml",
+   "config/dmaker.fan.p33.yaml"
+  ]
  },
  {
   "id": "dentra__esphome-components",
@@ -121,7 +151,10 @@
    "xiaomi_account",
    "zmai90v1"
   ],
-  "stars": 199
+  "stars": 199,
+  "examples": [
+   "zmai90.yaml"
+  ]
  },
  {
   "id": "SmartHome-yourself__sonoff-tx-ultimate-for-esphome",
@@ -131,7 +164,10 @@
   "components": [
    "tx_ultimate_touch"
   ],
-  "stars": 162
+  "stars": 162,
+  "examples": [
+   "component_test.yaml"
+  ]
  },
  {
   "id": "sairon__esphome-nspanel-lovelace-ui",
@@ -141,7 +177,11 @@
   "components": [
    "nspanel_lovelace"
   ],
-  "stars": 152
+  "stars": 152,
+  "examples": [
+   "examples/basic-config.yml",
+   "examples/advanced-config.yml"
+  ]
  },
  {
   "id": "stas-sl__esphome-sound-level-meter",
@@ -152,7 +192,12 @@
    "i2s",
    "sound_level_meter"
   ],
-  "stars": 133
+  "stars": 133,
+  "examples": [
+   "configs/minimal-example-config.yaml",
+   "configs/advanced-example-config.yaml",
+   "configs/sensor-community-example-config.yaml"
+  ]
  },
  {
   "id": "eigger__espcomponents",
@@ -182,7 +227,12 @@
    "ui_sound",
    "ws_bridge"
   ],
-  "stars": 118
+  "stars": 118,
+  "examples": [
+   "components/lvgl_fx/example.yaml",
+   "packages/scale/pet_scale.yaml",
+   "packages/sip/voice_pe/voice_pe.yaml"
+  ]
  },
  {
   "id": "muxa__esphome-state-machine",
@@ -192,7 +242,12 @@
   "components": [
    "state_machine"
   ],
-  "stars": 101
+  "stars": 101,
+  "examples": [
+   "toggle-example.yaml",
+   "dimmable-light-example.yaml",
+   "dual-switch-cover-example.yaml"
+  ]
  },
  {
   "id": "n-serrette__esphome_sd_card",
@@ -203,7 +258,11 @@
    "sd_file_server",
    "sd_mmc_card"
   ],
-  "stars": 86
+  "stars": 86,
+  "examples": [
+   "example.yaml",
+   "example.esp-idf.yaml"
+  ]
  },
  {
   "id": "mguaylam__esphome-gea",
@@ -213,7 +272,12 @@
   "components": [
    "gea"
   ],
-  "stars": 77
+  "stars": 77,
+  "examples": [
+   "devices/oven/PTD700RSN4SS.yaml",
+   "devices/dryer/GFD48GSSK0WW.yaml",
+   "devices/dryer/GTD72EBPN0DG.yaml"
+  ]
  },
  {
   "id": "nliaudat__esphome_ai_component",
@@ -267,7 +331,10 @@
    "tflite_waveform",
    "value_validator"
   ],
-  "stars": 77
+  "stars": 77,
+  "examples": [
+   "config_sample_forecast.yaml"
+  ]
  },
  {
   "id": "lumixen__esphome-hlink-ac",
@@ -277,7 +344,12 @@
   "components": [
    "hlink_ac"
   ],
-  "stars": 70
+  "stars": 70,
+  "examples": [
+   "build/hlink.yml",
+   "build/hlink_all.yml",
+   "build/hlink_switch.yml"
+  ]
  },
  {
   "id": "markusg1234__ESPHome-espidf_ble_keyboard",
@@ -287,7 +359,10 @@
   "components": [
    "espidf_ble_keyboard"
   ],
-  "stars": 68
+  "stars": 68,
+  "examples": [
+   "docs/full_example.yaml"
+  ]
  },
  {
   "id": "kralonur__samsung-washer-monitor-esphome",
@@ -297,7 +372,12 @@
   "components": [
    "samsung_washer"
   ],
-  "stars": 57
+  "stars": 57,
+  "examples": [
+   "firmware/washer.yaml",
+   "firmware/washer-thread.yaml",
+   "firmware/washer-dc92-02395a.yaml"
+  ]
  },
  {
   "id": "gizmo-boss__esphome-lvgl-dashboard",
@@ -307,7 +387,10 @@
   "components": [
    "axs15231_frame"
   ],
-  "stars": 35
+  "stars": 35,
+  "examples": [
+   "device.yaml"
+  ]
  },
  {
   "id": "akrabi__hisense_ac_esphome",
@@ -317,7 +400,12 @@
   "components": [
    "hisense_ac"
   ],
-  "stars": 34
+  "stars": 34,
+  "examples": [
+   "tests/full.yaml",
+   "tests/minimal.yaml",
+   "tests/two_instances.yaml"
+  ]
  },
  {
   "id": "nebulous__esphome-uart-link",
@@ -330,7 +418,12 @@
    "uart_tcp_client",
    "uart_tcp_server"
   ],
-  "stars": 31
+  "stars": 31,
+  "examples": [
+   "tests/compile/esp8266.yaml",
+   "tests/compile/esp32_idf.yaml",
+   "tests/valid/full_feature.yaml"
+  ]
  },
  {
   "id": "hn__esphome-its-g5",
@@ -340,7 +433,10 @@
   "components": [
    "its_g5_receiver"
   ],
-  "stars": 30
+  "stars": 30,
+  "examples": [
+   "its-g5-opentrafficmap.yaml"
+  ]
  },
  {
   "id": "trip5__EspHome-VFD-Clock",
@@ -350,7 +446,12 @@
   "components": [
    "vfd"
   ],
-  "stars": 29
+  "stars": 29,
+  "examples": [
+   "EHVClock.yaml",
+   "EHVClock-HA.yaml",
+   "EHVClock_LGLV16.yaml"
+  ]
  },
  {
   "id": "makstech__esphome-BusT4",
@@ -360,7 +461,10 @@
   "components": [
    "bus_t4"
   ],
-  "stars": 28
+  "stars": 28,
+  "examples": [
+   "example.yaml"
+  ]
  },
  {
   "id": "brown-studios__esphome-maxxfan-protocol",
@@ -370,7 +474,11 @@
   "components": [
    "maxxfan_protocol"
   ],
-  "stars": 25
+  "stars": 25,
+  "examples": [
+   "maxxfan-receiver-example.yaml",
+   "maxxfan-transmitter-example.yaml"
+  ]
  },
  {
   "id": "SoulSolistice__esphome_vitohome",
@@ -380,7 +488,12 @@
   "components": [
    "vitohome"
   ],
-  "stars": 22
+  "stars": 22,
+  "examples": [
+   "example/vitohome-dhw.yaml",
+   "example/vitohome-base.yaml",
+   "example/vitohome-climate.yaml"
+  ]
  },
  {
   "id": "PeterkoCZ91__esphome-wifi-csi",
@@ -390,7 +503,12 @@
   "components": [
    "espectre"
   ],
-  "stars": 21
+  "stars": 21,
+  "examples": [
+   "espectre-c5-template.yaml",
+   "espectre-c6-template.yaml",
+   "examples/pairwise_rx_node.yaml"
+  ]
  },
  {
   "id": "tiehfood__esphome-gps-pps-ntp-server",
@@ -402,7 +520,11 @@
    "gps_pps_time",
    "ntp_server"
   ],
-  "stars": 21
+  "stars": 21,
+  "examples": [
+   "docs/device/zeiss-esp32-s3-eth-poe-02.yaml",
+   "docs/device/zeiss-esp32-s3-eth-poe-02-clean.yaml"
+  ]
  },
  {
   "id": "mplogas__bleewerlite-esphome",
@@ -412,7 +534,10 @@
   "components": [
    "bleewer_light"
   ],
-  "stars": 19
+  "stars": 19,
+  "examples": [
+   "example.yaml"
+  ]
  },
  {
   "id": "DAB-LABS__esphome-ld2411s",
@@ -422,7 +547,10 @@
   "components": [
    "ld2411s"
   ],
-  "stars": 18
+  "stars": 18,
+  "examples": [
+   "example.yaml"
+  ]
  },
  {
   "id": "csabigee__nobo",
@@ -432,7 +560,11 @@
   "components": [
    "nobo"
   ],
-  "stars": 18
+  "stars": 18,
+  "examples": [
+   "example_component1.yaml",
+   "nobo.yaml"
+  ]
  },
  {
   "id": "andrewbackway__esphome-dometic_cfx_ble",
@@ -442,7 +574,10 @@
   "components": [
    "dometic_cfx_ble"
   ],
-  "stars": 16
+  "stars": 16,
+  "examples": [
+   "example.yaml"
+  ]
  },
  {
   "id": "johnf__actron-air-esphome",
@@ -452,7 +587,10 @@
   "components": [
    "actron_air_esphome"
   ],
-  "stars": 16
+  "stars": 16,
+  "examples": [
+   "test_compile.yaml"
+  ]
  },
  {
   "id": "tjhorner__esphome-transit-tracker",
@@ -462,7 +600,10 @@
   "components": [
    "transit_tracker"
   ],
-  "stars": 16
+  "stars": 16,
+  "examples": [
+   "examples/matrix-portal-s3.yaml"
+  ]
  },
  {
   "id": "leonardpitzu__esphome_somfy",
@@ -473,7 +614,12 @@
    "somfy",
    "somfy_iohc_capture"
   ],
-  "stars": 14
+  "stars": 14,
+  "examples": [
+   "somfy_rts.yaml",
+   "somfy_iohc_1w.yaml",
+   "somfy_iohc_2w.yaml"
+  ]
  },
  {
   "id": "pletch__esphome-vistaECP-idf",
@@ -483,7 +629,10 @@
   "components": [
    "vista_alarm_panel"
   ],
-  "stars": 14
+  "stars": 14,
+  "examples": [
+   "vista-ecp-idf.yaml"
+  ]
  },
  {
   "id": "pilotak__esphome-eeprom",
@@ -493,7 +642,10 @@
   "components": [
    "i2c_eeprom"
   ],
-  "stars": 13
+  "stars": 13,
+  "examples": [
+   "example.yaml"
+  ]
  },
  {
   "id": "xangin__esphome-lifegear-bath-heat",
@@ -503,7 +655,11 @@
   "components": [
    "lifegear_bath_heat"
   ],
-  "stars": 13
+  "stars": 13,
+  "examples": [
+   "example/lifegear-bath-heat.yaml",
+   "panel/lifegear-bath-heat-panel.yaml"
+  ]
  },
  {
   "id": "martinhladil__esphome_fujitsu_ac",
@@ -513,7 +669,10 @@
   "components": [
    "fujitsu_ac"
   ],
-  "stars": 11
+  "stars": 11,
+  "examples": [
+   "example.yaml"
+  ]
  },
  {
   "id": "stenvanhouwelingen__innova-climate",
@@ -523,7 +682,12 @@
   "components": [
    "innova_climate"
   ],
-  "stars": 11
+  "stars": 11,
+  "examples": [
+   "esphome-innova.yaml",
+   "examples/m5atom-serial-proxy.yaml",
+   "examples/m5nanoc6-serial-proxy.yaml"
+  ]
  },
  {
   "id": "juancase__esphome-xiaomi-lightbar-nrf24",
@@ -533,7 +697,11 @@
   "components": [
    "xiaomi_lightbar"
   ],
-  "stars": 10
+  "stars": 10,
+  "examples": [
+   "example/lightbar-esp32.yaml",
+   "example/lightbar-esp8266.yaml"
+  ]
  },
  {
   "id": "pfriedrich84__esphome-elero",
@@ -545,7 +713,12 @@
    "elero_group",
    "elero_web"
   ],
-  "stars": 10
+  "stars": 10,
+  "examples": [
+   "tests/configs/no_web.yaml",
+   "tests/configs/minimal.yaml",
+   "tests/configs/light_only.yaml"
+  ]
  },
  {
   "id": "ananyevgv__esphome-vindriktning-ikea",
@@ -555,7 +728,12 @@
   "components": [
    "pm1006k"
   ],
-  "stars": 9
+  "stars": 9,
+  "examples": [
+   "old/ikea-circle-new.yaml",
+   "old/ikea_external_components.yaml",
+   "old/ikea_external_components-v2.yaml"
+  ]
  },
  {
   "id": "darek-margas__esphome-tesla-ble-multi",
@@ -565,7 +743,10 @@
   "components": [
    "tesla_ble_vehicle"
   ],
-  "stars": 9
+  "stars": 9,
+  "examples": [
+   "multicar-test.yml"
+  ]
  },
  {
   "id": "Druidblack__esphome-ballu-oneair-asp-100",
@@ -575,7 +756,10 @@
   "components": [
    "ballu_oneair_climate"
   ],
-  "stars": 8
+  "stars": 8,
+  "examples": [
+   "ballu-oneair-asp-100.yaml"
+  ]
  },
  {
   "id": "d0np3p3__esphome-dreammaker-fan",
@@ -585,7 +769,12 @@
   "components": [
    "dm_fan"
   ],
-  "stars": 8
+  "stars": 8,
+  "examples": [
+   "dm_fan.yaml",
+   "bind_capture.yaml",
+   "remote_control.yaml"
+  ]
  },
  {
   "id": "jenscski__esphome-components",
@@ -597,7 +786,11 @@
    "sh1107_base",
    "sh1107_i2c"
   ],
-  "stars": 8
+  "stars": 8,
+  "examples": [
+   "esphome-aw9523.yaml",
+   "esphome-sh1107.yaml"
+  ]
  },
  {
   "id": "Benichou34__ESPHome_GoodHome",
@@ -607,7 +800,10 @@
   "components": [
    "GoodHome"
   ],
-  "stars": 7
+  "stars": 7,
+  "examples": [
+   "GoodHome.yaml"
+  ]
  },
  {
   "id": "dzikus__esphome-fiido-bms",
@@ -617,7 +813,11 @@
   "components": [
    "fiido_bms"
   ],
-  "stars": 7
+  "stars": 7,
+  "examples": [
+   "example.yaml",
+   ".intellisense.yaml"
+  ]
  },
  {
   "id": "effelle__ChimeraFX",
@@ -633,7 +833,10 @@
    "cfx_sequence",
    "cfx_sync"
   ],
-  "stars": 7
+  "stars": 7,
+  "examples": [
+   "tests/cfx_sync/follower-multilight.yaml"
+  ]
  },
  {
   "id": "memphi2__ESPHome-Yamaha-Serial",
@@ -643,7 +846,11 @@
   "components": [
    "yamaha_serial"
   ],
-  "stars": 7
+  "stars": 7,
+  "examples": [
+   "examples/yamaha_rx_v_full.yaml",
+   "examples/yamaha_rx_v_basic.yaml"
+  ]
  },
  {
   "id": "Bjk8kds__esphome-winsen-co-sensor",
@@ -655,7 +862,10 @@
    "ze15_co",
    "ze730_co"
   ],
-  "stars": 6
+  "stars": 6,
+  "examples": [
+   "example/ze730_co/ze730_co_example.yaml"
+  ]
  },
  {
   "id": "andrewbackway__esphome-dometic_cfx_wifi",
@@ -665,7 +875,10 @@
   "components": [
    "dometic_cfx3_wifi"
   ],
-  "stars": 6
+  "stars": 6,
+  "examples": [
+   "example.yaml"
+  ]
  },
  {
   "id": "andrastakacs__hunter-remote",
@@ -675,7 +888,11 @@
   "components": [
    "hunter_remote"
   ],
-  "stars": 5
+  "stars": 5,
+  "examples": [
+   "example_d1mini_base.yaml",
+   "example_d1mini_opensprinkler.yaml"
+  ]
  },
  {
   "id": "BetaHydri__esphome-mpu9250",
@@ -685,7 +902,10 @@
   "components": [
    "mpu9250"
   ],
-  "stars": 3
+  "stars": 3,
+  "examples": [
+   "example.yaml"
+  ]
  },
  {
   "id": "OperKH__esphome-qingping-cgg3",
@@ -695,7 +915,10 @@
   "components": [
    "qingping_cgg3"
   ],
-  "stars": 3
+  "stars": 3,
+  "examples": [
+   "example.yaml"
+  ]
  },
  {
   "id": "darrenweake__esphome-sensowash",
@@ -706,7 +929,11 @@
    "sensowash_serial",
    "web_dashboard"
   ],
-  "stars": 3
+  "stars": 3,
+  "examples": [
+   "example.yaml",
+   "config.yaml"
+  ]
  },
  {
   "id": "domgrimm__esphome-noise",
@@ -716,7 +943,12 @@
   "components": [
    "white_noise"
   ],
-  "stars": 3
+  "stars": 3,
+  "examples": [
+   "example.yaml",
+   "examples/airplay_with_noise.yaml",
+   "examples/bedside_sound_machine.yaml"
+  ]
  },
  {
   "id": "frabnet__esphome-wattcycle-ble",
@@ -726,7 +958,10 @@
   "components": [
    "wattcycle_ble"
   ],
-  "stars": 3
+  "stars": 3,
+  "examples": [
+   "demo.yaml"
+  ]
  },
  {
   "id": "francisrath__esphome-systemair",
@@ -736,7 +971,12 @@
   "components": [
    "systemair"
   ],
-  "stars": 2
+  "stars": 2,
+  "examples": [
+   "example.yaml",
+   "example.no.yaml",
+   "tests/components/systemair/hub-only.esp32-idf.yaml"
+  ]
  },
  {
   "id": "gheine__esphome-airplay",
@@ -748,7 +988,10 @@
    "airplay_alac",
    "airplay_raop"
   ],
-  "stars": 2
+  "stars": 2,
+  "examples": [
+   "example/speaker.yaml"
+  ]
  },
  {
   "id": "gregorhollmig__esphome-greenbox",
@@ -758,7 +1001,11 @@
   "components": [
    "greenbox_ble"
   ],
-  "stars": 2
+  "stars": 2,
+  "examples": [
+   "example/greenbox_esp32.yaml",
+   "example/greenbox_esp32c6.yaml"
+  ]
  },
  {
   "id": "khmm12__esphome-components",
@@ -769,7 +1016,12 @@
    "direct_gpio_remote_transmitter",
    "gpio_pwm_binary_sensor"
   ],
-  "stars": 2
+  "stars": 2,
+  "examples": [
+   "tests/gpio_pwm_binary_sensor.esp32.yaml",
+   "tests/gpio_pwm_binary_sensor.esp8266.yaml",
+   "tests/direct_gpio_remote_transmitter.esp8266.yaml"
+  ]
  },
  {
   "id": "CV8R__esphome-sony-vpl-hwxxes-rs232",
@@ -779,7 +1031,10 @@
   "components": [
    "sony_vpl_hwxxes"
   ],
-  "stars": 1
+  "stars": 1,
+  "examples": [
+   "example.yaml"
+  ]
  },
  {
   "id": "TexhFexLabs__hydronode-esphome",
@@ -789,7 +1044,12 @@
   "components": [
    "hydronode"
   ],
-  "stars": 1
+  "stars": 1,
+  "examples": [
+   "examples/basic-dht22.yaml",
+   "examples/hydroponics.yaml",
+   "examples/battery-power.yaml"
+  ]
  },
  {
   "id": "danez__esphome-beszel",
@@ -799,7 +1059,12 @@
   "components": [
    "beszel"
   ],
-  "stars": 1
+  "stars": 1,
+  "examples": [
+   "examples/esp32.yaml",
+   "examples/esp32-c3.yaml",
+   "examples/esp32-s3.yaml"
+  ]
  },
  {
   "id": "MajorDom-Systems__esphome-components",
@@ -812,7 +1077,11 @@
    "setup_code",
    "thread_provisioning"
   ],
-  "stars": 0
+  "stars": 0,
+  "examples": [
+   "examples/xiao-esp32c6.yaml",
+   "examples/esp32c3_improv_secure.yaml"
+  ]
  },
  {
   "id": "Rudd-O__grove-water-level-sensor",
@@ -822,7 +1091,10 @@
   "components": [
    "grove_water_level"
   ],
-  "stars": 0
+  "stars": 0,
+  "examples": [
+   "sample-device.yaml"
+  ]
  },
  {
   "id": "Sundancer78__esphome-ld2454",
@@ -832,7 +1104,10 @@
   "components": [
    "ld2454"
   ],
-  "stars": 0
+  "stars": 0,
+  "examples": [
+   "ld2454-test.yaml"
+  ]
  },
  {
   "id": "Timvrakas__esphome-ws-umb",
@@ -842,7 +1117,10 @@
   "components": [
    "lufft_umb"
   ],
-  "stars": 0
+  "stars": 0,
+  "examples": [
+   "example.yaml"
+  ]
  },
  {
   "id": "edymax__hayward-omnix-esphome",
@@ -852,7 +1130,10 @@
   "components": [
    "hayward_pump"
   ],
-  "stars": 0
+  "stars": 0,
+  "examples": [
+   "pool-pump-ble.example.yaml"
+  ]
  },
  {
   "id": "eman__esphome-ha-api",
@@ -864,7 +1145,12 @@
    "ha_api_core",
    "ha_history"
   ],
-  "stars": 0
+  "stars": 0,
+  "examples": [
+   "examples/basic.yaml",
+   "examples/lvgl_sparkline.yaml",
+   "examples/weather_forecast.yaml"
+  ]
  },
  {
   "id": "kodi1__esphome_fuzzy",
@@ -875,7 +1161,10 @@
    "fuzzy_logic",
    "mlx90640"
   ],
-  "stars": 0
+  "stars": 0,
+  "examples": [
+   "fuzzy.yaml"
+  ]
  },
  {
   "id": "remcom__esphome-component",
@@ -891,7 +1180,12 @@
    "sunspec",
    "thermia_itec_eco"
   ],
-  "stars": 0
+  "stars": 0,
+  "examples": [
+   "examples/aqara_fp2/aqara-fp2.yaml",
+   "examples/sunspec/solis-sunspec.yaml",
+   "examples/immich/immich-photo-frame.yaml"
+  ]
  },
  {
   "id": "skuzait__esphome-uart_tcp_control",
@@ -901,7 +1195,10 @@
   "components": [
    "uart_tcp_control"
   ],
-  "stars": 0
+  "stars": 0,
+  "examples": [
+   "examples/meter_ir_bridge.yaml"
+  ]
  },
  {
   "id": "vishnu3983__BellSense",
@@ -911,7 +1208,10 @@
   "components": [
    "doorbell"
   ],
-  "stars": 0
+  "stars": 0,
+  "examples": [
+   "BellSense.yaml"
+  ]
  },
  {
   "id": "wergio__esphome-auroramonitor",
@@ -921,6 +1221,9 @@
   "components": [
    "aurora_monitor"
   ],
-  "stars": 0
+  "stars": 0,
+  "examples": [
+   "esphome-auroramonitor.yaml"
+  ]
  }
 ]

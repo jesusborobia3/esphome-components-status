@@ -60,5 +60,24 @@ class SecretsTest(unittest.TestCase):
         self.assertEqual(found["wifi_name"], "dummy-value-123")
 
 
+@unittest.skipIf(probe is None, "PyYAML not installed")
+class HarnessTest(unittest.TestCase):
+    def test_placeholders(self):
+        out = probe.fill_placeholders("mac_address: 58:2D:34:XX:XX:XX\n  ssid: ''\n  password: ''\n")
+        self.assertIn("58:2D:34:AA:AA:AA", out)
+        self.assertIn("ssid: 'dummy-ssid'", out)
+        self.assertIn("password: ''", out)
+
+    def test_shaped_secrets(self):
+        self.assertEqual(len(probe.dummy_secret("handshake_key")), 8)
+        self.assertTrue(probe.dummy_secret("beszel_hub_public_key").startswith("ssh-ed25519 "))
+
+    def test_keeps_other_components_only(self):
+        entries = [{"source": "github://a/b", "components": ["mine", "posix_tz"]}, {"source": "github://c/d"},
+                   {"source": "github://e/f", "components": ["mine"]}]
+        self.assertEqual(probe.other_sources(entries, ["mine"]),
+                         [{"source": "github://a/b", "components": ["posix_tz"]}])
+
+
 if __name__ == "__main__":
     unittest.main()
