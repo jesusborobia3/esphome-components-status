@@ -1,15 +1,15 @@
 {
- "date": "2026-12-29",
+ "date": "2026-12-31",
  "versions": [
   "2026.11.3",
   "2026.12.3"
  ],
- "run": 52575787731,
+ "run": 53036969100,
  "rows": [
   {
    "id": "syssi__esphome-jk-bms",
    "repo": "syssi/esphome-jk-bms",
-   "sha": "aeb83c249c54bd10434fc01a78d9753d385c9d04",
+   "sha": "88a85c723160f82f648a983feea6e1d7785a4391",
    "example": "esp32-example.yaml",
    "components": [
     "heltec_balancer_ble",
@@ -307,14 +307,14 @@
      "example": "configs/minimal-example-config.yaml",
      "ok": false,
      "stage": "compile",
-     "error": "/home/runner/work/_temp/repo/configs/.esphome/build/sound-level-meter/src/esphome/components/i2s/i2s.h:4:10: fatal error: driver/i2s.h: No such file or directory\n    4 | #include <driver/i2s.h>\n      |          ^~~~~~~~~~~~~~\ncompilation terminated.\n\n[1015/1049] Building CXX object esp-idf/src/CMakeFiles/__idf_src.dir/esphome/components/esp32/throw_stubs.cpp.obj\n[1016/1049] Building CXX object esp-idf/src/CMakeFiles/__idf_src.dir/esphome/components/esp32/vasprintf_stubs.cpp.obj\n[1017/1049] Building CXX object esp-idf/src/CMakeFiles/__idf_src.dir/esphome/components/esp32/tzset_stubs.cpp.obj"
+     "error": "/home/runner/work/_temp/repo/configs/.esphome/build/sound-level-meter/src/esphome/components/i2s/i2s.h:4:10: fatal error: driver/i2s.h: No such file or directory\n    4 | #include <driver/i2s.h>\n      |          ^~~~~~~~~~~~~~\ncompilation terminated.\n\n[1014/1049] Building CXX object esp-idf/src/CMakeFiles/__idf_src.dir/esphome/components/esp32/printf_stubs.cpp.obj\n[1015/1049] Building CXX object esp-idf/src/CMakeFiles/__idf_src.dir/esphome/components/esp32/tzset_stubs.cpp.obj\n[1016/1049] Building CXX object esp-idf/src/CMakeFiles/__idf_src.dir/esphome/components/esp32/vasprintf_stubs.cpp.obj"
     }
    }
   },
   {
    "id": "eigger__espcomponents",
    "repo": "eigger/espcomponents",
-   "sha": "7d5c70990988d6a806c1b96fd947852c173def1b",
+   "sha": "6fdabd7aa67f2dfa59302f45268e1fe94b49e987",
    "example": "components/lvgl_fx/example.yaml",
    "components": [
     "a2dp_speaker",
@@ -410,7 +410,7 @@
   {
    "id": "mguaylam__esphome-gea",
    "repo": "mguaylam/esphome-gea",
-   "sha": "95cf5a6fa4b006b25533a4ce7a95cad749a740d4",
+   "sha": "6c78bb8b46ff28e802015a6147ea16ba2ef2c2ff",
    "example": "devices/oven/PTD700RSN4SS.yaml",
    "components": [
     "gea"
@@ -504,7 +504,7 @@
   {
    "id": "lumixen__esphome-hlink-ac",
    "repo": "lumixen/esphome-hlink-ac",
-   "sha": "f4862b8c13ae30d8fc97d99d902a6cf080fc7513",
+   "sha": "8a0033d99cc866b3bc56b1a8be0e91a60ab3353b",
    "example": "build/hlink.yml",
    "components": [
     "hlink_ac"
@@ -529,7 +529,7 @@
   {
    "id": "markusg1234__ESPHome-espidf_ble_keyboard",
    "repo": "markusg1234/ESPHome-espidf_ble_keyboard",
-   "sha": "45e71579301bb8d90d78ff565f466c38065d02cf",
+   "sha": "331df73ac4074261461ad9bcf786a8dc983770da",
    "example": "docs/full_example.yaml",
    "components": [
     "espidf_ble_keyboard"
@@ -554,7 +554,7 @@
   {
    "id": "kralonur__samsung-washer-monitor-esphome",
    "repo": "kralonur/samsung-washer-monitor-esphome",
-   "sha": "b94af45e2e81777cf4cd7cfb313acc7bb4af063a",
+   "sha": "549e606fdfc4e99868dda879b6fb46b40aad3a3b",
    "example": "firmware/washer.yaml",
    "components": [
     "samsung_washer"
@@ -1010,7 +1010,7 @@
   {
    "id": "pletch__esphome-vistaECP-idf",
    "repo": "pletch/esphome-vistaECP-idf",
-   "sha": "067407e1f183810801c7af9303c5e175b1b0936e",
+   "sha": "63b904de9359758590b2e0d0721ccbf49cece1ce",
    "example": "vista-ecp-idf.yaml",
    "components": [
     "vista_alarm_panel"
@@ -1072,13 +1072,13 @@
      "example": "example/lifegear-bath-heat.yaml",
      "ok": false,
      "stage": "compile",
-     "error": "/home/runner/work/_temp/repo/example/.esphome/build/lifegear-bath-heat/src/esphome/components/lifegear_bath_heat/lifegear_bath_heat.h:19:10: fatal error: driver/rmt_rx.h: No such file or directory\n   19 | #include <driver/rmt_rx.h>\n      |          ^~~~~~~~~~~~~~~~~\ncompilation terminated.\n\n[756/825] Building CXX object esp-idf/src/CMakeFiles/__idf_src.dir/esphome/components/factory_reset/factory_reset_device.cpp.obj\n[757/825] Building CXX object esp-idf/src/CMakeFiles/__idf_src.dir/esphome/components/internal_temperature/internal_temperature_esp32.cpp.obj\n[758/825] Building CXX object esp-idf/src/CMakeFiles/__idf_src.dir/esphome/components/esphome/ota/ota_esphome.cpp.obj"
+     "error": "/home/runner/work/_temp/repo/example/.esphome/build/lifegear-bath-heat/src/esphome/components/lifegear_bath_heat/lifegear_bath_heat.h:19:10: fatal error: driver/rmt_rx.h: No such file or directory\n   19 | #include <driver/rmt_rx.h>\n      |          ^~~~~~~~~~~~~~~~~\ncompilation terminated.\n\n[757/825] Building CXX object esp-idf/src/CMakeFiles/__idf_src.dir/esphome/components/factory_reset/factory_reset_device.cpp.obj\n[758/825] Building CXX object esp-idf/src/CMakeFiles/__idf_src.dir/esphome/components/esphome/ota/ota_esphome_udp.cpp.obj\n[759/825] Building CXX object esp-idf/src/CMakeFiles/__idf_src.dir/esphome/components/internal_temperature/internal_temperature_esp32.cpp.obj"
     },
     "2026.12.3": {
      "example": "example/lifegear-bath-heat.yaml",
      "ok": false,
      "stage": "compile",
-     "error": "/home/runner/work/_temp/repo/example/.esphome/build/lifegear-bath-heat/src/esphome/components/lifegear_bath_heat/lifegear_bath_heat.h:19:10: fatal error: driver/rmt_rx.h: No such file or directory\n   19 | #include <driver/rmt_rx.h>\n      |          ^~~~~~~~~~~~~~~~~\ncompilation terminated.\n\n[830/901] Building CXX object esp-idf/src/CMakeFiles/__idf_src.dir/esphome/components/factory_reset/factory_reset_device.cpp.obj\n[831/901] Building CXX object esp-idf/src/CMakeFiles/__idf_src.dir/esphome/components/internal_temperature/internal_temperature_common.cpp.obj\n[832/901] Building CXX object esp-idf/src/CMakeFiles/__idf_src.dir/esphome/components/internal_temperature/internal_temperature_esp32.cpp.obj"
+     "error": "/home/runner/work/_temp/repo/example/.esphome/build/lifegear-bath-heat/src/esphome/components/lifegear_bath_heat/lifegear_bath_heat.h:19:10: fatal error: driver/rmt_rx.h: No such file or directory\n   19 | #include <driver/rmt_rx.h>\n      |          ^~~~~~~~~~~~~~~~~\ncompilation terminated.\n\n[830/901] Building CXX object esp-idf/src/CMakeFiles/__idf_src.dir/esphome/components/factory_reset/factory_reset_device.cpp.obj\n[831/901] Building CXX object esp-idf/src/CMakeFiles/__idf_src.dir/esphome/components/internal_temperature/internal_temperature_esp32.cpp.obj\n[832/901] Building CXX object esp-idf/src/CMakeFiles/__idf_src.dir/esphome/components/internal_temperature/internal_temperature_common.cpp.obj"
     }
    }
   },
@@ -1339,7 +1339,7 @@
   {
    "id": "dzikus__esphome-fiido-bms",
    "repo": "dzikus/esphome-fiido-bms",
-   "sha": "d06b5cd308b7dac31ec00ce2260709abdc456112",
+   "sha": "10a6f440774157d251210b96d52a833f21565145",
    "example": "example.yaml",
    "components": [
     "fiido_bms"
@@ -1560,13 +1560,13 @@
      "example": "example.yaml",
      "ok": false,
      "stage": "compile",
-     "error": "/home/runner/work/_temp/repo/.esphome/build/sensowash-bridge/src/esphome/components/sensowash_serial/sensowash_serial.h:20:10: fatal error: esphome/components/light/light_state.h: No such file or directory\n   20 | #include \"esphome/components/light/light_state.h\"\n      |          ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~\ncompilation terminated.\n\n[1202/1237] Building CXX object esp-idf/src/CMakeFiles/__idf_src.dir/esphome/components/select/select_traits.cpp.obj\n[1203/1237] Building CXX object esp-idf/src/CMakeFiles/__idf_src.dir/esphome/components/sensor/sensor.cpp.obj\n[1204/1237] Building CXX object esp-idf/src/CMakeFiles/__idf_src.dir/esphome/components/select/select_call.cpp.obj"
+     "error": "/home/runner/work/_temp/repo/.esphome/build/sensowash-bridge/src/esphome/components/sensowash_serial/sensowash_serial.h:20:10: fatal error: esphome/components/light/light_state.h: No such file or directory\n   20 | #include \"esphome/components/light/light_state.h\"\n      |          ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~\ncompilation terminated.\n\n[1200/1237] Building CXX object esp-idf/src/CMakeFiles/__idf_src.dir/esphome/components/select/select.cpp.obj\n[1201/1237] Building CXX object esp-idf/src/CMakeFiles/__idf_src.dir/esphome/components/sensor/sensor.cpp.obj\n[1202/1237] Building CXX object esp-idf/src/CMakeFiles/__idf_src.dir/esphome/components/select/select_call.cpp.obj"
     },
     "2026.12.3": {
      "example": "example.yaml",
      "ok": false,
      "stage": "compile",
-     "error": "/home/runner/work/_temp/repo/.esphome/build/sensowash-bridge/src/esphome/components/sensowash_serial/sensowash_serial.h:20:10: fatal error: esphome/components/light/light_state.h: No such file or directory\n   20 | #include \"esphome/components/light/light_state.h\"\n      |          ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~\ncompilation terminated.\n\n[1198/1235] Building CXX object esp-idf/src/CMakeFiles/__idf_src.dir/esphome/components/select/select_call.cpp.obj\n[1199/1235] Building CXX object esp-idf/src/CMakeFiles/__idf_src.dir/esphome/components/sha256/sha256.cpp.obj\n[1200/1235] Generating esp-idf/esp_system/ld/sections.ld"
+     "error": "/home/runner/work/_temp/repo/.esphome/build/sensowash-bridge/src/esphome/components/sensowash_serial/sensowash_serial.h:20:10: fatal error: esphome/components/light/light_state.h: No such file or directory\n   20 | #include \"esphome/components/light/light_state.h\"\n      |          ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~\ncompilation terminated.\n\n[1197/1235] Building CXX object esp-idf/src/CMakeFiles/__idf_src.dir/esphome/components/select/select.cpp.obj\n[1198/1235] Building CXX object esp-idf/src/CMakeFiles/__idf_src.dir/esphome/components/safe_mode/safe_mode.cpp.obj\n[1199/1235] Building CXX object esp-idf/src/CMakeFiles/__idf_src.dir/esphome/components/select/select_traits.cpp.obj"
     }
    }
   },
@@ -1668,7 +1668,7 @@
      "example": "example/speaker.yaml",
      "ok": false,
      "stage": "compile",
-     "error": "/home/runner/work/_temp/repo/example/.esphome/build/airplay-speaker/src/esphome/components/airplay_raop/raop.c:29:10: fatal error: mbedtls/rsa.h: No such file or directory\n   29 | #include <mbedtls/rsa.h>\n      |          ^~~~~~~~~~~~~~~\ncompilation terminated.\n\n[1156/1259] Building CXX object esp-idf/sendspin__sendspin-cpp/CMakeFiles/__idf_sendspin__sendspin-cpp.dir/src/player_role.cpp.obj\n[1157/1259] Building CXX object esp-idf/sendspin__sendspin-cpp/CMakeFiles/__idf_sendspin__sendspin-cpp.dir/src/controller_role.cpp.obj\n[1158/1259] Building CXX object esp-idf/sendspin__sendspin-cpp/CMakeFiles/__idf_sendspin__sendspin-cpp.dir/src/client.cpp.obj"
+     "error": "/home/runner/work/_temp/repo/example/.esphome/build/airplay-speaker/src/esphome/components/airplay_raop/raop.c:29:10: fatal error: mbedtls/rsa.h: No such file or directory\n   29 | #include <mbedtls/rsa.h>\n      |          ^~~~~~~~~~~~~~~\ncompilation terminated.\n\n[1157/1259] Building C object esp-idf/src/CMakeFiles/__idf_src.dir/esphome/components/airplay_raop/rtp.c.obj\nFAILED: [code=1] esp-idf/src/CMakeFiles/__idf_src.dir/esphome/components/airplay_raop/rtp.c.obj\n/home/runner/.cache/esphome/idf/tools/xtensa-esp-elf/esp-15.2.0_20251204/xtensa-esp-elf/bin/xtensa-esp32s3-elf-gcc @esp-idf/src/CMakeFiles/__idf_src.dir/esphome/components/airplay_raop/rtp.c.obj.rsp -MD -MT esp-idf/src/CMakeFiles/__idf_src.dir/esphome/components/airplay_raop/rtp.c.obj -MF esp-idf/src/CMakeFiles/__idf_src.dir/esphome/components/airplay_raop/rtp.c.obj.d -o esp-idf/src/CMakeFiles/__idf_src.dir/esphome/components/airplay_raop/rtp.c.obj -c /home/runner/work/_temp/repo/example/.esphome/build/airplay-speaker/src/esphome/components/airplay_raop/rtp.c"
     }
    }
   },
@@ -1822,7 +1822,7 @@
      "example": "examples/xiao-esp32c6.yaml",
      "ok": false,
      "stage": "compile",
-     "error": "/home/runner/work/_temp/repo/examples/.esphome/build/xiao-c6-thread/src/esphome/components/setup_code/setup_code.cpp:4:10: fatal error: mbedtls/gcm.h: No such file or directory\n    4 | #include <mbedtls/gcm.h>\n      |          ^~~~~~~~~~~~~~~\ncompilation terminated.\n\n[1646/1682] Building CXX object esp-idf/src/CMakeFiles/__idf_src.dir/esphome/components/noise/noise_handshake.cpp.obj\n[1647/1682] Generating esp-idf/esp_system/ld/sections.ld\nNOTE: /home/runner/.cache/esphome/idf/frameworks/6.1.1/components/bt/host/bluedroid/Kconfig.in:75: Choice symbol BT_ENC_KEY_SIZE_CTRL_STD (member of BT_ENC_KEY_SIZE_CTRL_ENABLED choice) is defined with a warning, which has no effect for choice symbols."
+     "error": "/home/runner/work/_temp/repo/examples/.esphome/build/xiao-c6-thread/src/esphome/components/setup_code/setup_code.cpp:4:10: fatal error: mbedtls/gcm.h: No such file or directory\n    4 | #include <mbedtls/gcm.h>\n      |          ^~~~~~~~~~~~~~~\ncompilation terminated.\n\n[1646/1682] Building CXX object esp-idf/src/CMakeFiles/__idf_src.dir/esphome/components/noise/noise_handshake.cpp.obj\n[1647/1682] Building CXX object esp-idf/src/CMakeFiles/__idf_src.dir/esphome/components/sensor/sensor.cpp.obj\n[1648/1682] Building CXX object esp-idf/src/CMakeFiles/__idf_src.dir/esphome/components/openthread/openthread_esp.cpp.obj"
     }
    }
   },
@@ -1922,7 +1922,7 @@
      "example": "pool-pump-ble.example.yaml",
      "ok": false,
      "stage": "compile",
-     "error": "/home/runner/work/_temp/repo/.esphome/build/pool-pump-ble/src/esphome/components/hayward_pump/hayward_protocol.cpp:5:10: fatal error: mbedtls/aes.h: No such file or directory\n    5 | #include \"mbedtls/aes.h\"\n      |          ^~~~~~~~~~~~~~~\ncompilation terminated.\n\n[1226/1281] Building CXX object esp-idf/src/CMakeFiles/__idf_src.dir/esphome/components/esphome/ota/ota_esphome_udp.cpp.obj\n[1227/1281] Building CXX object esp-idf/src/CMakeFiles/__idf_src.dir/esphome/components/ethernet_info/ethernet_info_text_sensor.cpp.obj\n[1228/1281] Building CXX object esp-idf/src/CMakeFiles/__idf_src.dir/esphome/components/ethernet/ethernet_component_esp32.cpp.obj"
+     "error": "/home/runner/work/_temp/repo/.esphome/build/pool-pump-ble/src/esphome/components/hayward_pump/hayward_protocol.cpp:5:10: fatal error: mbedtls/aes.h: No such file or directory\n    5 | #include \"mbedtls/aes.h\"\n      |          ^~~~~~~~~~~~~~~\ncompilation terminated.\n\n[1228/1281] Building CXX object esp-idf/src/CMakeFiles/__idf_src.dir/esphome/components/esphome/ota/ota_esphome_udp.cpp.obj\n[1229/1281] Building CXX object esp-idf/src/CMakeFiles/__idf_src.dir/esphome/components/esphome/ota/ota_esphome.cpp.obj\n[1230/1281] Building CXX object esp-idf/src/CMakeFiles/__idf_src.dir/esphome/components/ethernet_info/ethernet_info_text_sensor.cpp.obj"
     }
    }
   },
