@@ -56,7 +56,8 @@ with dummy secrets. Checked {escape(data["date"])}. <a href="feed.xml">RSS of ch
 <a href="{REPO}">source and data</a> · <a href="{REPO}/issues">report a wrong row</a></p>
 <p>{escape(summary)}</p>
 <p>A green build does not mean the component works on your board: only the example was compiled.</p>
-<ul>{"".join(item(r, old, new) for r in rows)}</ul></body></html>
+<ul>{"".join(item(r, old, new) for r in rows)}</ul><script data-goatcounter="https://jesusbs14.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+</body></html>
 """
 
 
